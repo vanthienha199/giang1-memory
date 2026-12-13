@@ -4,36 +4,38 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Giăng 1:1–29</title>
-<meta name="claude:search" content="A practice site for memorizing John 1:1-29 in Vietnamese word for word. It has a memory palace with seven rooms, first-letter cues, fading text, fill-in-the-blank, typing with word-level checking, phrase ordering, verse-chain and verse-number games, a spaced-repetition daily review and a mock recitation exam. Wine-red and gold scripture flashcard trainer, like a Bible memory app.">
+<meta name="claude:search" content="A practice site for memorizing John 1:1-29 in Vietnamese word for word for a recitation contest. It has a daily plan with a contest-date countdown, first-letter typing with instant checking, a word-level error log and hot-spot drill, contest simulation with tap-to-mark grading, recall-first verse joins, a chẳng/không and archaic-word quiz, a memory palace, fading text, fill-in-the-blank, typing with a diff and a spoken cue-and-respond drill. Wine-red and gold scripture trainer, like a Bible memory app.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141011);--ink:light-dark(#1e1719,#f2eaea);--mut:light-dark(#6b5e61,#b4a5a8);--line:light-dark(#e9e1e2,#3a2e31);--card:light-dark(#f8f3f3,#1f181a);--wine:light-dark(#5b1530,#3d0d20);--wine2:light-dark(#7a2244,#8a2a50);--gold:light-dark(#e7b525,#f1c84a);--goldt:light-dark(#8a6500,#f1c84a);--ok:light-dark(#1d7a4a,#5cc993);--bad:light-dark(#b3261e,#ff8077);--okbg:light-dark(#e5f4ec,#173226);--badbg:light-dark(#fbe7e5,#3a1a19)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141011);--ink:light-dark(#1e1719,#f2eaea);--mut:light-dark(#6b5e61,#b4a5a8);--line:light-dark(#e9e1e2,#3a2e31);--card:light-dark(#f8f3f3,#1f181a);--wine:light-dark(#5b1530,#3d0d20);--wine2:light-dark(#7a2244,#d0668f);--gold:light-dark(#e7b525,#f1c84a);--ok:light-dark(#1d7a4a,#5cc993);--bad:light-dark(#b3261e,#ff8077);--okbg:light-dark(#e5f4ec,#173226);--badbg:light-dark(#fbe7e5,#3a1a19)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
 .in{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 h1,h2,h3{font-family:Lora,Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+h2{font-size:26px}
 button,select,input,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.hero{background:var(--wine);color:#fff4ee;padding-block:max(28px,env(safe-area-inset-top,0px)) 28px}
-.top{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:flex-end}
+.hero{background:var(--wine);color:#fff4ee;padding-block:max(26px,env(safe-area-inset-top,0px)) 24px}
+.top{display:flex;flex-wrap:wrap;gap:22px;justify-content:space-between;align-items:flex-end}
 .ref{margin:0 0 6px;color:#f3d27a;font-weight:600}
 .hero h1{font-size:clamp(32px,6vw,52px)}
-.sub{margin:10px 0 0;max-width:56ch;color:#f0dcd6}
-.stats{display:flex;gap:22px}
+.sub{margin:10px 0 0;max-width:58ch;color:#f0dcd6}
+.stats{display:flex;flex-wrap:wrap;gap:22px}
 .stat b{display:block;font:600 clamp(30px,5vw,44px)/1 Lora,serif;color:#f3d27a}
 .stat span{font-size:14px;color:#f0dcd6}
-.map{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:26px}
+.map{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:22px}
 .room{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:10px 12px}
 .room button.rn{all:unset;cursor:pointer;display:block;font-weight:600;font-size:14px;color:#fff4ee}
 .room button.rn small{color:#f0dcd6;font-weight:400}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.chip{width:36px;height:36px;border-radius:9px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff4ee;font-weight:600;font-size:14px}
+.chip{width:36px;height:36px;border-radius:9px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff4ee;font-weight:600;font-size:14px;position:relative}
 .chip.m1{background:rgba(231,181,37,.22)}.chip.m2{background:rgba(231,181,37,.45)}.chip.m3{background:rgba(231,181,37,.7);color:#2a1a00}
 .chip.m4,.chip.m5,.chip.m6{background:#e7b525;color:#2a1a00;border-color:#e7b525}.chip.m6{box-shadow:0 0 0 2px #fff4ee inset}
+.chip.done::after{content:"";position:absolute;right:-3px;top:-3px;width:10px;height:10px;border-radius:50%;background:#7ee2a8;border:2px solid var(--wine)}
 .chip.on{outline:3px solid #fff4ee;outline-offset:1px}
 .legend{margin:12px 0 0;font-size:13px;color:#f0dcd6}
 .tabs{display:flex;gap:6px;overflow-x:auto;padding-block:12px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
@@ -44,31 +46,35 @@ button{cursor:pointer}
 .seg button{border:1px solid var(--line);background:transparent;border-radius:8px;padding:8px 11px;min-height:40px;font-size:14px}
 .seg button.on{background:var(--gold);border-color:var(--gold);color:#2a1a00;font-weight:600}
 .opt{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--mut)}
-.opt input{width:20px;height:20px;accent-color:var(--wine2)}
+.opt input[type=checkbox]{width:20px;height:20px;accent-color:var(--wine2)}
 main{padding-bottom:40px}
-.lead{color:var(--mut);margin:4px 0 16px;max-width:70ch}
+.lead{color:var(--mut);margin:4px 0 16px;max-width:72ch}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
 .stack{display:grid;gap:14px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
 .vr{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:start;padding:12px 0;border-bottom:1px solid var(--line)}
 .vr.now{background:color-mix(in srgb,var(--gold) 14%,transparent)}
-.num{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-weight:600}
-.vt{font:19px/1.7 Lora,Georgia,serif;margin:0}
+.num{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-weight:600;display:grid;place-items:center}
+.vt{font:19px/1.75 Lora,Georgia,serif;margin:0}
+.vn{font:600 14px "Be Vietnam Pro",sans-serif;color:var(--wine2);margin-right:4px;vertical-align:super}
 mark{background:color-mix(in srgb,var(--gold) 38%,transparent);color:inherit;border-radius:3px;padding:0 2px}
+.hot{background:color-mix(in srgb,var(--bad) 18%,transparent);border-radius:3px}
 .btn{border:1px solid var(--wine2);background:var(--wine);color:#fff4ee;border-radius:10px;padding:10px 16px;min-height:44px;font-weight:600}
 .btn.alt{background:transparent;color:var(--ink);border-color:var(--line)}
 .btn.ok{background:var(--ok);border-color:var(--ok)}.btn.bad{background:var(--bad);border-color:var(--bad)}
 .btn:active{transform:scale(.97)}
 .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.sp{justify-content:space-between}
 .tk{display:inline-block;cursor:pointer;border-radius:5px;padding:0 3px;margin:1px 0}
 .tk:hover{background:color-mix(in srgb,var(--gold) 25%,transparent)}
 .tk.f{font-family:"Be Vietnam Pro",sans-serif;font-weight:600;color:var(--wine2);letter-spacing:.02em}
 .tk.h{color:var(--mut)}
 .tk.open{color:var(--ink);background:color-mix(in srgb,var(--gold) 22%,transparent)}
-.bl{border:0;border-bottom:2px solid var(--wine2);background:transparent;font:18px Lora,serif;padding:2px 4px;margin:2px 2px;width:auto;min-width:3ch}
+.bl{border:0;border-bottom:2px solid var(--wine2);background:transparent;font:18px Lora,serif;padding:2px 4px;margin:2px;min-width:3ch}
 .bl.ok{border-color:var(--ok);background:var(--okbg)}.bl.bad{border-color:var(--bad);background:var(--badbg)}
 .fix{color:var(--ok);font:600 14px "Be Vietnam Pro",sans-serif}
 textarea{width:100%;min-height:140px;border:1px solid var(--line);border-radius:12px;padding:12px;background:var(--bg);font:18px/1.6 Lora,serif}
-select{min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:0 10px;font-size:16px}
+select,input[type=date],input[type=number]{min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:0 10px;font-size:16px}
 .big{font:600 clamp(28px,5vw,40px)/1.1 Lora,serif;margin:0}
 .lbl{font-size:14px;color:var(--mut);margin:0 0 6px}
 .cue{font:italic 18px/1.6 Lora,serif;margin:8px 0 0}
@@ -76,16 +82,23 @@ select{min-height:44px;border:1px solid var(--line);border-radius:10px;backgroun
 .d .miss{color:var(--bad);text-decoration:underline wavy;font-weight:600}
 .d .extra{color:var(--mut);text-decoration:line-through}
 .d{font:18px/1.8 Lora,serif}
-.pool,.ans{display:flex;flex-wrap:wrap;gap:8px;min-height:56px;padding:10px;border-radius:12px}
-.ans{border:2px dashed var(--line)}
-.pc{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:8px 12px;font:17px Lora,serif;text-align:left;min-height:44px}
-.ans .pc{background:color-mix(in srgb,var(--gold) 18%,var(--bg))}
 .opts{display:grid;gap:8px}
 .opts button{border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:12px 14px;text-align:left;font:17px Lora,serif;min-height:48px}
 .opts button.ok{border-color:var(--ok);background:var(--okbg)}.opts button.bad{border-color:var(--bad);background:var(--badbg)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:8px}
-.grid button{min-height:48px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-weight:600}
-.grid button.ok{background:var(--okbg);border-color:var(--ok)}.grid button.bad{background:var(--badbg);border-color:var(--bad)}
+.lw{border-radius:4px;padding:0 1px}
+.lw.ok{color:var(--ink)}
+.lw.bad{color:var(--bad);font-weight:600;background:var(--badbg)}
+.lw.cur{display:inline-block;width:1.6ch;height:1.2em;vertical-align:-.2em;border-bottom:3px solid var(--wine2);animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{border-color:transparent}}
+.lw.fut,.lp.fut{display:none}
+.lebox{min-height:120px;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);cursor:text}
+.lebox.shake{animation:sh .25s}
+@keyframes sh{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.lein{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.kbd{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:5px;margin-top:12px}
+.kbd button{min-height:44px;border:1px solid var(--line);background:var(--card);border-radius:8px;font-weight:600;text-transform:uppercase}
+.mk{border:0;background:transparent;padding:2px 3px;border-radius:5px;font:inherit;color:inherit}
+.mk.x{background:var(--badbg);color:var(--bad);text-decoration:line-through}
 .rooms{display:grid;gap:18px}
 .rm{border-radius:16px;overflow:hidden;border:1px solid var(--line)}
 .rmh{background:var(--wine);color:#fff4ee;padding:14px 18px;display:flex;gap:14px;align-items:center}
@@ -107,14 +120,21 @@ th{font-size:13px;color:var(--mut);font-weight:600}
 .trap small{display:block;font:600 13px "Be Vietnam Pro",sans-serif;color:var(--mut);margin-bottom:4px}
 .note{font-size:14px;color:var(--mut);margin:8px 0 0}
 .toast{position:fixed;left:50%;bottom:max(18px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:14px;max-width:90vw;z-index:20}
-.how{padding-block:28px 44px;border-top:1px solid var(--line)}
-.how h2{font-size:28px;margin-bottom:12px}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:14px}
-.steps div{border-left:4px solid var(--gold);padding:4px 0 4px 14px}
-.steps b{display:block;margin-bottom:4px}
-.how a{color:var(--wine2)}
 .pill{display:inline-block;background:var(--okbg);color:var(--ok);font-weight:600;font-size:13px;border-radius:999px;padding:2px 10px}
-@media(max-width:600px){.vr{grid-template-columns:40px 1fr}.vr .play{grid-column:2}.trap{grid-template-columns:1fr}.vt{font-size:18px}}
+.pill.r{background:var(--badbg);color:var(--bad)}
+.plan{display:grid;gap:10px}
+.blk{display:grid;grid-template-columns:110px 1fr;gap:12px;align-items:start;padding:12px 0;border-bottom:1px solid var(--line)}
+.blk b{color:var(--wine2)}
+.go{border:0;background:none;color:var(--wine2);font-weight:600;text-decoration:underline;padding:0;min-height:32px}
+.bars{display:grid;gap:6px}
+.bars div{display:grid;grid-template-columns:120px 1fr 40px;gap:10px;align-items:center;font-size:14px}
+.bars i{display:block;height:12px;border-radius:6px;background:var(--bad)}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.tips div{border-left:4px solid var(--gold);padding:4px 0 4px 12px}
+.tips b{display:block}
+.how{padding-block:28px 44px;border-top:1px solid var(--line)}
+.how a{color:var(--wine2)}
+@media(max-width:600px){.vr{grid-template-columns:40px 1fr}.vr .play{grid-column:2}.trap{grid-template-columns:1fr}.vt{font-size:18px}.blk{grid-template-columns:1fr;gap:4px}.bars div{grid-template-columns:90px 1fr 32px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
@@ -124,36 +144,35 @@ th{font-size:13px;color:var(--mut);font-weight:600}
   <div>
    <p class="ref">Giăng 1:1–29 · 29 câu</p>
    <h1>Thuộc từng chữ, từng câu</h1>
-   <p class="sub">Bấm một ô số để luyện riêng câu đó, bấm tên phòng để luyện cả phòng. Màu vàng càng đậm là câu càng chắc.</p>
+   <p class="sub">Bấm ô số để luyện riêng câu đó, bấm tên phòng để luyện cả phòng. Vàng càng đậm là câu càng chắc; chấm xanh là câu đã đạt hôm nay.</p>
   </div>
   <div class="stats">
-   <div class="stat"><b id="sMaster">0</b><span>câu đã chắc</span></div>
-   <div class="stat"><b id="sDue">29</b><span>câu cần ôn</span></div>
-   <div class="stat"><b id="sStreak">0</b><span>ngày liên tục</span></div>
+   <div class="stat"><b id="sLeft">–</b><span>ngày đến cuộc thi</span></div>
+   <div class="stat"><b id="sToday">0/29</b><span>câu đạt hôm nay</span></div>
+   <div class="stat"><b id="sHot">0</b><span>chữ hay sai</span></div>
   </div>
  </div>
  <div id="map" class="map"></div>
- <p class="legend">Viền trắng: chưa ôn · vàng nhạt → vàng đậm: nhớ chắc dần · vàng có viền trong: thuộc lâu dài</p>
+ <p class="legend">Viền trắng: chưa luyện · vàng nhạt → vàng đậm: nhớ chắc dần · chấm xanh: đã đạt yêu cầu hôm nay</p>
 </div></header>
 <nav class="tabs in" id="tabs"></nav>
 <div class="in bar">
  <div class="seg" id="rng"></div>
- <label class="opt"><input type="checkbox" id="oP"> Bỏ qua dấu câu và chữ hoa khi chấm</label>
+ <label class="opt"><input type="checkbox" id="oP"> Bỏ qua dấu câu, chữ hoa, gạch nối khi chấm</label>
  <label class="opt"><input type="checkbox" id="oT"> Bỏ qua dấu thanh</label>
 </div>
 <main class="in" id="view"></main>
 <section class="in how">
- <h2>Cách học để thuộc 100% từng chữ</h2>
- <p class="lead">Anh đã thuộc khoảng 70% và biết mỗi phần nằm ở đâu. Phần còn thiếu là chữ chính xác. Cách hiệu quả nhất là tự nhớ lại trước khi nhìn chữ, ôn lại theo khoảng cách ngày tăng dần, và luyện kỹ chỗ nối giữa các câu.</p>
- <div class="steps">
-  <div><b>1. Ôn hôm nay (10 phút)</b>Mỗi sáng ôn các câu đến hạn. Câu nào quên quay về ôn lại ngày mai; câu thuộc được giãn ra 1, 2, 4, 7, 15, 30 ngày.</div>
-  <div><b>2. Một phòng mỗi lượt</b>Chữ cái đầu → Xóa dần đến 100% → Gõ lại. Chỉ chuyển phòng khi gõ lại được 100%.</div>
-  <div><b>3. Chỗ nối giữa các câu</b>Chơi Nối câu cho cả 29 câu. Người thi thường vấp ở chữ đầu câu kế tiếp, không phải giữa câu.</div>
-  <div><b>4. Bẫy dễ nhầm</b>Đọc kỹ các cặp câu gần giống nhau và chữ cổ như "sanh", "Nầy", "trổi hơn".</div>
-  <div><b>5. Thi thử</b>Mỗi ngày một lượt ngẫu nhiên. Câu sai tự động quay về Ôn hôm nay.</div>
-  <div><b>6. Nghe trước khi ngủ</b>Mở Đọc &amp; nghe, đọc thầm theo một lượt cả 29 câu.</div>
+ <h2>Vì sao luyện theo cách này</h2>
+ <div class="tips" style="margin-top:14px">
+  <div><b>Nhớ lại trước, nhìn sau</b>Tự nhớ lại rồi kiểm tra ngay hiệu quả hơn đọc lại hay nghe lại.</div>
+  <div><b>Mỗi ngày đủ 29 câu</b>Khi cuộc thi chỉ còn vài ngày, khoảng cách ôn tốt nhất là 1 ngày. Câu yếu cần 3 lần đúng trong ngày.</div>
+  <div><b>Chấm từng chữ, không chấm cảm giác</b>Người học hay tự chấm "gần đúng là đúng". Gõ chữ cái đầu và bấm đánh dấu từng chữ sai giúp chấm thật.</div>
+  <div><b>Ngủ giữa hai buổi</b>Luyện buổi tối rồi đi ngủ, sáng hôm sau chạy nguội trước khi nhìn chữ. Đêm cuối không thức khuya học.</div>
+  <div><b>Cẩn thận chữ hiện đại</b>Khi hồi hộp, người thi hay đổi "sanh" thành "sinh", "nầy" thành "này", "trổi" thành "trội", "chẳng" thành "không".</div>
+  <div><b>Hỏi ban tổ chức</b>Thi đọc liền 1–29, gọi số câu, hay viết? Nhắc bài trừ điểm thế nào? Dùng bản in nào?</div>
  </div>
- <p class="note">Nguồn tham khảo: <a href="https://biblememory.com/scripture-memory-techniques">Bible Memory: so sánh kỹ thuật</a> · <a href="https://www.remem.me/spaced-repetition">Remember Me: ôn ngắt quãng</a> · <a href="https://www.christianitytoday.com/pastors/?p=44259">Christianity Today: nghiên cứu nhớ lại chủ động của Karpicke</a>. Tiến độ chỉ lưu trên trình duyệt này.</p>
+ <p class="note">Nguồn: Roediger &amp; Karpicke 2006 (nhớ lại chủ động); Cepeda và cộng sự 2008 (khoảng cách ôn theo hạn thi); Dunlosky &amp; Rawson 2012 (tự chấm bị lạc quan); Rowland 2014 (tự nhớ lại hơn trắc nghiệm). Tổng hợp tại <a href="https://github.com/vanthienha199/giang1-memory">trang dự án</a>. Tiến độ chỉ lưu trên trình duyệt này.</p>
 </section>
 <script>
 {
@@ -161,11 +180,11 @@ const V=["Ban đầu có Ngôi-Lời, Ngôi-Lời ở cùng Đức Chúa Trời,
 const ROOMS=[
  {k:"A",name:"Cổng ánh sáng",a:1,b:5,tip:"Câu 1 có ba nhịp: CÓ, Ở CÙNG, LÀ. Câu 2 lặp lại nhịp giữa nhưng đổi thành \"Ngài\"."},
  {k:"B",name:"Hành lang người làm chứng",a:6,b:8,tip:"Câu 6 giới thiệu tên, câu 7 nói Giăng đến để làm gì, câu 8 nói Giăng không phải là gì."},
- {k:"C",name:"Phòng thế-gian",a:9,b:13,tip:"Đi từ thế-gian (9, 10) đến xứ mình (11), người nhận (12), rồi sanh bởi Đức Chúa Trời (13). Câu 12 chưa hết ý, kết bằng dấu phẩy; câu 13 mở bằng chữ \"là\" viết thường."},
- {k:"D",name:"Lều vinh-hiển",a:14,b:18,tip:"14 cái lều và vinh-hiển, 15 Giăng kêu lớn, 16 bình nước tràn, 17 hai bàn tay, 18 tấm màn và lòng Cha."},
- {k:"E",name:"Sân hỏi cung",a:19,b:23,tip:"Đếm câu hỏi \"ông là ai?\": câu 19 một lần, câu 21 một lần, câu 22 hai lần. Câu 21 hỏi Ê-li trước, tiên-tri sau, mỗi lần đáp \"Không phải.\""},
- {k:"F",name:"Bờ sông Giô-đanh",a:24,b:28,tip:"24 ai được sai đến, 25 họ hỏi gì, 26 nước, 27 dây giày, 28 việc xảy ra ở đâu."},
- {k:"G",name:"Đồi Chiên con",a:29,b:29,tip:"Câu kết: \"Qua ngày sau\", rồi \"Kìa,\", rồi danh xưng và công việc của Chiên con."}];
+ {k:"C",name:"Phòng thế-gian",a:9,b:13,tip:"Thế-gian (9, 10), xứ mình (11), người nhận (12), sanh bởi Đức Chúa Trời (13). Câu 12 kết bằng dấu phẩy; câu 13 mở bằng chữ \"là\" viết thường."},
+ {k:"D",name:"Lều vinh-hiển",a:14,b:18,tip:"14 cái lều, 15 Giăng kêu lớn, 16 bình nước tràn, 17 hai bàn tay, 18 tấm màn và lòng Cha. Câu 16 \"Vả,\" và 17 \"Vì\": hai chữ V liền nhau."},
+ {k:"E",name:"Sân hỏi cung",a:19,b:23,tip:"\"là ai?\" ở câu 19 đến 22 đếm 1-0-1-2. Câu 21: Ê-li trước, tiên-tri sau, mỗi lần đáp \"Không phải.\""},
+ {k:"F",name:"Bờ sông Giô-đanh",a:24,b:28,tip:"24 ai được sai đến, 25 họ hỏi gì, 26 nước, 27 dây giày, 28 ở đâu. Báp-têm ở 25, 26, 28: ông, ta, Giăng."},
+ {k:"G",name:"Đồi Chiên con",a:29,b:29,tip:"\"Qua ngày sau\", rồi \"Kìa,\", rồi danh xưng và công việc của Chiên con."}];
 const CUE={
 1:["Trên cổng đá khắc ba dòng: Ngôi-Lời CÓ, Ngôi-Lời Ở CÙNG, Ngôi-Lời LÀ Đức Chúa Trời.",["Ban đầu có Ngôi-Lời","ở cùng","là Đức Chúa Trời"]],
 2:["Bước qua cổng, bậc thềm đầu tiên ghi lại nhịp giữa: Ngài Ở CÙNG Đức Chúa Trời.",["Ban đầu Ngài","ở cùng"]],
@@ -177,14 +196,14 @@ const CUE={
 8:["Có người gọi Giăng là \"đèn\". Giăng lắc đầu nhưng tay vẫn chỉ về ngọn đèn.",["Chính người chẳng phải","song người phải"]],
 9:["Quả địa cầu bật sáng: đây là sự sáng THẬT, đến thế-gian soi-sáng mọi người.",["Sự sáng nầy","sự sáng thật","soi-sáng mọi người"]],
 10:["Ngôi-Lời đứng trên quả địa cầu do chính Ngài làm nên, nhưng mọi người quay lưng, không nhìn biết.",["ở thế-gian","làm nên bởi Ngài","chẳng từng nhìn biết"]],
-11:["Ngài gõ cửa nhà mình; người nhà đóng sập cửa.",["trong xứ mình","dân mình chẳng hề nhận lấy"]],
+11:["Ngài gõ cửa nhà mình; người nhà đóng sập cửa trước khi kịp nói gì.",["trong xứ mình","dân mình chẳng hề nhận lấy"]],
 12:["Một người mở cửa, nhận ngay tờ giấy \"quyền-phép trở nên con-cái Đức Chúa Trời\".",["hễ ai đã nhận Ngài","quyền-phép","tin danh Ngài"]],
-13:["Ba ống nghiệm bị gạch chéo: khí-huyết, tình-dục, ý người. Một ngôi sao sáng: sanh bởi Đức Chúa Trời.",["sanh bởi khí-huyết","tình-dục","ý người","vậy"]],
-14:["Giữa sân dựng một cái lều: Ngôi-Lời ở giữa chúng ta. Biển treo \"đầy ơn và lẽ thật\". Ánh vinh-hiển của Con một từ nơi Cha.",["trở nên xác-thịt","đầy ơn và lẽ thật","ngắm xem","Con một đến từ nơi Cha"]],
-15:["Giăng đứng ở cửa lều kêu lớn, chỉ người đến sau đang bước lên trước mình.",["kêu lên rằng","Đấng đến sau ta trổi hơn ta","vốn trước ta"]],
+13:["Ba ống nghiệm bị gạch chéo: khí-huyết, tình-dục, ý người. Một ngôi sao sáng: sanh bởi Đức Chúa Trời. Bốn chữ \"bởi\": ba lần không, một lần có.",["sanh bởi khí-huyết","tình-dục","ý người","vậy"]],
+14:["Giữa sân dựng một cái lều: Ngôi-Lời ở giữa chúng ta. Biển treo \"đầy ơn và lẽ thật\". Ánh vinh-hiển của Con một vừa ĐẾN từ nơi Cha.",["trở nên xác-thịt","đầy ơn và lẽ thật","ngắm xem","Con một đến từ nơi Cha"]],
+15:["Giăng đứng ở cửa lều kêu lớn, chỉ người đến sau đang bước lên trước mình. Bốn chữ \"ta\".",["kêu lên rằng","Đấng đến sau ta trổi hơn ta","vốn trước ta"]],
 16:["Một bình nước tràn đầy rót vào ly của mọi người, ơn rót thêm ơn.",["Vả","đầy-dẫy","ơn càng thêm ơn"]],
 17:["Hai bàn tay: Môi-se cầm hai bảng luật-pháp; Đức Chúa Jêsus-Christ cầm ơn và lẽ thật.",["luật-pháp","Môi-se","Jêsus-Christ mà đến"]],
-18:["Một tấm màn che: không ai thấy Đức Chúa Trời. Con một ở trong lòng Cha vén màn, giãi-bày Cha.",["Chẳng hề ai thấy","trong lòng Cha","giãi-bày"]],
+18:["Một tấm màn che: không ai thấy Đức Chúa Trời. Con một Ở trong lòng Cha vén màn, giãi-bày Cha.",["Chẳng hề ai thấy","trong lòng Cha","giãi-bày"]],
 19:["Đoàn thầy tế-lễ và người Lê-vi từ Giê-ru-sa-lem kéo tới, chĩa micro: \"Ông là ai?\"",["Nầy là lời chứng","thầy tế-lễ","Lê-vi","Ông là ai?"]],
 20:["Giăng giơ tay, xưng thẳng, không chối: mình không phải là Đấng Christ.",["xưng ra","chẳng chối chi hết","không phải là Đấng Christ"]],
 21:["Hai tấm thẻ đoán: thẻ Ê-li lật úp, thẻ tiên-tri lật úp. \"Không phải.\" \"Không phải.\"",["Ê-li chăng?","đấng tiên-tri chăng?","Không phải."]],
@@ -197,36 +216,47 @@ const CUE={
 28:["Tấm biển chỉ đường: Bê-tha-ni, bên kia sông Giô-đanh.",["Bê-tha-ni","bên kia sông Giô-đanh"]],
 29:["Ngày hôm sau, một chú chiên con bước tới, mang gánh tội-lỗi của thế-gian, rồi gánh ấy biến mất.",["Qua ngày sau","Kìa, Chiên con","cất tội-lỗi thế-gian đi"]]};
 const TRAPS=[
- [["Ban đầu có Ngôi-Lời",1],["Ban đầu Ngài ở cùng Đức Chúa Trời.",2],"Câu 2 dùng \"Ngài\", không lặp \"Ngôi-Lời\", và không có chữ \"có\"."],
- [["tối-tăm chẳng hề nhận lấy sự sáng.",5],["dân mình chẳng hề nhận lấy.",11],"Cùng \"chẳng hề nhận lấy\"; câu 11 dừng ngay sau đó."],
- [["thế-gian chẳng từng nhìn biết Ngài.",10],["các ngươi không nhận biết.",26],"\"chẳng từng nhìn biết\" và \"không nhận biết\"."],
- [["Người đến để làm chứng, là làm chứng về sự sáng,",7],["song người phải làm chứng về sự sáng.",8],"Câu 7 có \"là làm chứng\"; câu 8 có \"song người phải\"."],
- [["đầy ơn và lẽ thật;",14],["còn ơn và lẽ thật bởi Đức Chúa Jêsus-Christ mà đến.",17],"Câu 14 \"đầy ơn\", câu 17 \"còn ơn\"."],
- [["Con một đến từ nơi Cha.",14],["chỉ Con một ở trong lòng Cha,",18],"\"đến từ nơi Cha\" và \"ở trong lòng Cha\"."],
- [["Đấng đến sau ta trổi hơn ta, vì Ngài vốn trước ta.",15],["Ấy là Đấng đến sau ta, ta chẳng đáng mở dây giày Ngài.",27],"Cùng \"Đấng đến sau ta\"; câu 15 có \"trổi hơn\", câu 27 có \"chẳng đáng\"."],
- [["Phải là Ê-li chăng? … Ông phải là đấng tiên-tri chăng?",21],["chẳng phải Đấng Christ, chẳng phải Ê-li, chẳng phải đấng tiên-tri,",25],"Thứ tự ở câu 25: Đấng Christ, Ê-li, đấng tiên-tri."],
- [["Ông là ai?",19],["Vậy thì ông là ai? … Ông tự xưng mình là ai?",22],"Câu 19 viết hoa \"Ông là ai?\"; câu 21 và 22 là \"Vậy thì ông là ai?\"; câu 22 kết bằng \"Ông tự xưng mình là ai?\"."],
+ [["Ban đầu có Ngôi-Lời,",1],["Ban đầu Ngài ở cùng Đức Chúa Trời.",2],"Câu 2 dùng \"Ngài\" và không có chữ \"có\"."],
+ [["tối-tăm chẳng hề nhận lấy sự sáng.",5],["dân mình chẳng hề nhận lấy.",11],"Câu 5 còn \"sự sáng\"; câu 11 dừng ngay ở \"nhận lấy\"."],
+ [["chẳng hề (5) · chẳng từng (10) · chẳng hề (11)",5],["thế-gian chẳng từng nhìn biết Ngài.",10],"Ba câu từ chối theo nhịp H-T-H: hề, từng, hề."],
+ [["thế-gian chẳng từng nhìn biết Ngài.",10],["mà các ngươi không nhận biết.",26],"Câu 10 \"chẳng từng nhìn biết\"; ở bờ sông (26) Giăng nói \"không nhận biết\"."],
+ [["Người đến để làm chứng, là làm chứng về sự sáng,",7],["song người phải làm chứng về sự sáng.",8],"Câu 7 có \"là làm chứng\" và kết bằng \"ai nấy đều tin\"; câu 8 kết bằng \"về sự sáng\"."],
+ [["ở giữa chúng ta, đầy ơn và lẽ thật;",14],["còn ơn và lẽ thật bởi Đức Chúa Jêsus-Christ mà đến.",17],"Chuỗi: 14 đầy → 16 đầy-dẫy → ơn càng thêm ơn → 17 còn ơn."],
+ [["Con một đến từ nơi Cha.",14],["chỉ Con một ở trong lòng Cha,",18],"\"14 đến, 18 ở\": câu 14 là chuyển động, câu 18 là ở yên."],
+ [["ở giữa chúng ta,",14],["có một Đấng ở giữa các ngươi",26],"Câu 14 người kể nói \"chúng ta\"; câu 26 Giăng nói với người Pha-ri-si \"các ngươi\"."],
+ [["Đấng đến sau ta trổi hơn ta, vì Ngài vốn trước ta.",15],["Ấy là Đấng đến sau ta, ta chẳng đáng mở dây giày Ngài.",27],"Câu 15 có \"trổi hơn\" và bốn chữ \"ta\"; câu 27 có \"chẳng đáng\"."],
+ [["Phải là Ê-li chăng? … Ông phải là đấng tiên-tri chăng?",21],["chẳng phải Đấng Christ, chẳng phải Ê-li, chẳng phải đấng tiên-tri,",25],"Câu 25 đi đúng thứ tự 20–21: Đấng Christ, Ê-li, tiên-tri. Câu 21: câu hỏi đầu không có \"Ông\", câu hỏi sau thêm \"Ông\"."],
+ [["Ông là ai?",19],["Vậy thì ông là ai? … Ông tự xưng mình là ai?",22],"\"là ai?\" ở câu 19, 20, 21, 22 đếm 1-0-1-2, tổng cộng 4 lần."],
+ [["Họ lại hỏi: Vậy thì ông là ai?",21],["Họ lại hỏi rằng: Nếu ông chẳng phải",25],"Bên hỏi: lại hỏi (21), bèn nói (22), lại hỏi rằng (25). Bên đáp: xưng (20), trả lời (23), Giăng trả lời (26)."],
  [["Có một người Đức Chúa Trời sai đến,",6],["Những kẻ chịu sai đến cùng Giăng",24],"\"Đức Chúa Trời sai đến\" và \"chịu sai đến cùng Giăng\"."],
- [["thì Ngài ban cho quyền-phép … là ban cho những kẻ tin danh Ngài,",12],["Vì luật-pháp đã ban cho bởi Môi-se,",17],"Câu 12 có hai lần \"ban cho\"."],
- [["Giăng làm chứng về Ngài khi kêu lên rằng:",15],["Nầy là lời chứng của Giăng,",19],"\"làm chứng về Ngài\" và \"lời chứng của Giăng\"."],
- [["Họ lại hỏi: Vậy thì ông là ai?",21],["Họ lại hỏi rằng: Nếu ông chẳng phải",25],"Câu 21 \"Họ lại hỏi:\", câu 25 \"Họ lại hỏi rằng:\". Câu 22 là \"Họ bèn nói:\"."]];
-const SPELL=[["sanh",13,"không phải \"sinh\""],["Nầy / nầy",19,"câu 9 \"Sự sáng nầy\", câu 19 \"Nầy là lời chứng\""],["trổi hơn",15,"không phải \"trội hơn\""],["giãi-bày",18,"có gạch nối"],["Hãy ban đường của Chúa cho bằng",23,"\"ban\" là san cho phẳng"],["Vả,",16,"chữ mở đầu câu 16 có dấu phẩy"],["Jêsus-Christ / Đức Chúa Jêsus",17,"câu 17 \"Jêsus-Christ\", câu 29 \"Đức Chúa Jêsus\""],["mấy thầy tế-lễ, mấy người Lê-vi",19,"hai lần \"mấy\""],["chẳng chối chi hết",20,""],["thì cớ sao",25,""],["Chiên con",29,"\"con\" viết thường"]];
-const MODES=[["review","Ôn hôm nay"],["read","Đọc & nghe"],["palace","Lâu đài ký ức"],["letters","Chữ cái đầu"],["fade","Xóa dần"],["fill","Điền từ"],["type","Gõ lại"],["order","Xếp câu"],["chain","Nối câu"],["number","Số câu"],["traps","Bẫy dễ nhầm"],["exam","Thi thử"]];
+ [["Những kẻ chịu sai đến cùng Giăng",24],["Những việc đó đã xảy ra tại thành Bê-tha-ni,",28],"Luật +4: cặp câu mở đầu giống nhau luôn cách nhau 4: 5 và 9, 10 và 14, 21 và 25, 24 và 28."]];
+const ARCH=[[13,"sanh","sinh"],[9,"nầy","này"],[19,"Nầy","Này"],[15,"trổi","trội"],[18,"giãi-bày","giải bày"],[16,"Vả,","Và,"],[17,"Jêsus-Christ","Giê-xu Christ"],[23,"ban","san"],[25,"cớ","lý"],[20,"chi","gì"],[3,"chi","gì"],[12,"hễ","hể"]];
+const MODES=[["today","Hôm nay"],["letters","Gõ chữ cái"],["hot","Điểm nóng"],["exam","Thi thật"],["joins","Nối câu"],["traps","Bẫy & mẹo"],["fade","Xóa dần"],["fill","Điền từ"],["type","Gõ cả chữ"],["palace","Lâu đài ký ức"],["listen","Nghe & đáp"],["number","Số câu"]];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const KEY="giang1-mem-v1";
 let st;try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){st={}}
-st.v=st.v||{};st.days=st.days||[];st.opt=st.opt||{punct:true,tone:false};st.rng=st.rng||"all";st.mode=st.mode||"review";
+st.v=st.v||{};st.days=st.days||[];st.opt=st.opt||{punct:true,tone:false};st.rng=st.rng||"all";st.err=st.err||{};st.day=st.day||{};st.fadeLv=st.fadeLv||{};
+if(!["today","letters","hot","exam","joins","traps","fade","fill","type","palace","listen","number"].includes(st.mode))st.mode="today";
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 const pad=n=>String(n).padStart(2,"0");
 const dstr=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
 const today=()=>dstr(new Date());
 const addD=k=>{const d=new Date();d.setDate(d.getDate()+k);return dstr(d)};
+const daysLeft=()=>{if(!st.deadline)return null;const [y,m,d]=st.deadline.split("-").map(Number);const t=new Date();t.setHours(0,0,0,0);return Math.round((new Date(y,m-1,d)-t)/864e5)};
 const IV=[0,1,2,4,7,15,30];
 const rec=n=>st.v[n]||(st.v[n]={b:0,d:today(),r:0,w:0});
 const box=n=>st.v[n]?st.v[n].b:0;
-function rate(n,q){const r=rec(n);if(q===0){r.b=0;r.d=today();r.w++}else if(q===1){r.d=addD(1);r.w++}else{r.b=Math.min(6,r.b+1);r.d=addD(IV[r.b]);r.r++}const t=today();if(!st.days.includes(t))st.days.push(t);save();drawTop()}
+function dayObj(){if(st.day.date!==today())st.day={date:today(),c:{},e:{}};return st.day}
+const cleanT=n=>dayObj().c[n]||0;
+const need=n=>(box(n)>=3&&!dayObj().e[n])?1:3;
+const doneT=n=>cleanT(n)>=need(n);
+function rate(n,q){const r=rec(n),D=dayObj();if(q===0){r.b=0;r.d=today();r.w++;D.e[n]=true}else if(q===1){r.d=addD(1);r.w++;D.e[n]=true}else{r.b=Math.min(6,r.b+1);let k=IV[r.b];const L=daysLeft();if(L!==null&&L>0)k=Math.min(k,1);else if(L!==null&&L<=0)k=Math.min(k,1);r.d=addD(k);r.r++;D.c[n]=(D.c[n]||0)+1}const t=today();if(!st.days.includes(t))st.days.push(t);save();drawTop()}
 const isDue=n=>{const r=st.v[n];return !r||r.d<=today()};
+function recordErr(n,i){const k=n+":"+i;const e=st.err[k]||(st.err[k]={c:0,ok:0});e.c++;e.ok=0;e.last=today();dayObj().e[n]=true;save()}
+function recordOk(n,i){const e=st.err[n+":"+i];if(e&&e.c>0){e.ok++;if(e.ok>=3){e.c=0;e.ok=0}save()}}
+const hotList=()=>Object.entries(st.err).filter(([k,e])=>e.c>0).map(([k,e])=>{const [n,i]=k.split(":").map(Number);return{n,i,c:e.c}}).filter(x=>V[x.n-1]&&W(x.n)[x.i]).sort((a,b)=>b.c-a.c||a.n-b.n||a.i-b.i);
+const isHot=(n,i)=>{const e=st.err[n+":"+i];return e&&e.c>0};
 const W=n=>V[n-1].split(" ");
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const pick=a=>a[Math.floor(Math.random()*a.length)];
@@ -235,110 +265,169 @@ function R(){const g=st.rng;if(g==="all")return Array.from({length:29},(_,i)=>i+
 const rngLabel=()=>{const g=st.rng;if(g==="all")return "cả 29 câu";const r=ROOMS.find(x=>x.k===g);return r?("phòng "+r.k+", câu "+r.a+(r.b>r.a?"–"+r.b:"")):"câu "+String(g).slice(1)};
 function parts(t){const lead=(t.match(/^[^\p{L}]*/u)||[""])[0];const trail=(t.match(/[^\p{L}]*$/u)||[""])[0];const core=t.slice(lead.length,t.length-trail.length);return{lead,core,trail}}
 function fl(t){const p=parts(t);return p.lead+p.core.split("-").map(x=>x.charAt(0)).join("-")+p.trail}
-function toks(s){s=String(s).normalize("NFC").trim();if(!st.opt.punct)return s.split(/\s+/).filter(Boolean);s=s.toLowerCase().replace(/-/g," ").replace(/[.,:;?!“”"'()…]/g," ");if(st.opt.tone)s=s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d");return s.split(/\s+/).filter(Boolean)}
-function diff(a,b){const m=a.length,n=b.length,L=[];for(let i=0;i<=m;i++)L.push(new Uint16Array(n+1));for(let i=m-1;i>=0;i--)for(let j=n-1;j>=0;j--)L[i][j]=a[i]===b[j]?L[i+1][j+1]+1:Math.max(L[i+1][j],L[i][j+1]);const o=[];let i=0,j=0;while(i<m&&j<n){if(a[i]===b[j]){o.push(["eq",a[i]]);i++;j++}else if(L[i+1][j]>=L[i][j+1]){o.push(["miss",a[i]]);i++}else{o.push(["extra",b[j]]);j++}}while(i<m)o.push(["miss",a[i++]]);while(j<n)o.push(["extra",b[j++]]);const eq=L[0][0];return{o,score:m?Math.round(100*eq/Math.max(m,n)):0}}
+const base=c=>String(c).normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/đ/g,"d").replace(/Đ/g,"d").toLowerCase();
+function toks(s){s=String(s).normalize("NFC").trim();if(!st.opt.punct)return s.split(/\s+/).filter(Boolean);s=s.toLowerCase().replace(/-/g," ").replace(/[.,:;?!“”"'()…]/g," ");if(st.opt.tone)s=s.normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/đ/g,"d");return s.split(/\s+/).filter(Boolean)}
+function diff(a,b){const m=a.length,n=b.length,L=[];for(let i=0;i<=m;i++)L.push(new Uint16Array(n+1));for(let i=m-1;i>=0;i--)for(let j=n-1;j>=0;j--)L[i][j]=a[i]===b[j]?L[i+1][j+1]+1:Math.max(L[i+1][j],L[i][j+1]);const o=[];let i=0,j=0;while(i<m&&j<n){if(a[i]===b[j]){o.push(["eq",a[i]]);i++;j++}else if(L[i+1][j]>=L[i][j+1]){o.push(["miss",a[i]]);i++}else{o.push(["extra",b[j]]);j++}}while(i<m)o.push(["miss",a[i++]]);while(j<n)o.push(["extra",b[j++]]);return{o,score:m?Math.round(100*L[0][0]/Math.max(m,n)):0}}
 const showDiff=d=>'<p class="d">'+d.o.map(([t,w])=>t==="eq"?esc(w):'<span class="'+t+'">'+esc(w)+"</span>").join(" ")+"</p>";
 function hl(n){let s=esc(V[n-1]);for(const h of CUE[n][1]){const e=esc(h);const i=s.indexOf(e);if(i>=0)s=s.slice(0,i)+"<mark>"+e+"</mark>"+s.slice(i+e.length)}return s}
-let toastT;function toast(m){let t=$(".toast");if(!t){t=document.createElement("div");t.className="toast";document.body.appendChild(t)}t.textContent=m;clearTimeout(toastT);toastT=setTimeout(()=>t.remove(),2600)}
-const S={fade:2,fill:1,rate:.9,ord:null,ch:null,nm:null,rev:{},ex:null,typeN:null,typeAll:false,hint:false,okC:0,tot:0};
-function streak(){const set=new Set(st.days);let k=0;const d=new Date();if(!set.has(dstr(d)))d.setDate(d.getDate()-1);while(set.has(dstr(d))){k++;d.setDate(d.getDate()-1)}return k}
+const hotText=n=>W(n).map((t,i)=>isHot(n,i)?'<span class="hot">'+esc(t)+"</span>":esc(t)).join(" ");
+let toastT;function toast(m){let t=$(".toast");if(!t){t=document.createElement("div");t.className="toast";document.body.appendChild(t)}t.textContent=m;clearTimeout(toastT);toastT=setTimeout(()=>t.remove(),2800)}
+const fmt=ms=>{const s=Math.floor(ms/1000);return Math.floor(s/60)+":"+pad(s%60)};
+const S={fill:1,rate:.9,gap:8,okC:0,tot:0,le:null,lt:{mode:"run",stage:0},ex:null,tq:null,jn:null,nm:null,rev:{},typeN:null,typeAll:false,hint:false,fadeSeed:1,hk:false,hd:null};
 function drawTop(){
- $("#map").innerHTML=ROOMS.map(r=>{let c="";for(let n=r.a;n<=r.b;n++)c+='<button class="chip m'+box(n)+(st.rng==="v"+n?" on":"")+'" data-a="rng" data-r="v'+n+'" aria-label="Câu '+n+'">'+n+"</button>";return '<div class="room"><button class="rn" data-a="rng" data-r="'+r.k+'">'+r.k+" · "+esc(r.name)+" <small>"+r.a+(r.b>r.a?"–"+r.b:"")+'</small></button><div class="chips">'+c+"</div></div>"}).join("");
- let m=0,d=0;for(let n=1;n<=29;n++){if(box(n)>=3)m++;if(isDue(n))d++}
- $("#sMaster").textContent=m;$("#sDue").textContent=d;$("#sStreak").textContent=streak();
+ $("#map").innerHTML=ROOMS.map(r=>{let c="";for(let n=r.a;n<=r.b;n++)c+='<button class="chip m'+box(n)+(doneT(n)?" done":"")+(st.rng==="v"+n?" on":"")+'" data-a="rng" data-r="v'+n+'" aria-label="Câu '+n+'">'+n+"</button>";return '<div class="room"><button class="rn" data-a="rng" data-r="'+r.k+'">'+r.k+" · "+esc(r.name)+" <small>"+r.a+(r.b>r.a?"–"+r.b:"")+'</small></button><div class="chips">'+c+"</div></div>"}).join("");
+ let d=0;for(let n=1;n<=29;n++)if(doneT(n))d++;
+ const L=daysLeft();$("#sLeft").textContent=L===null?"–":(L<0?"đã qua":L);$("#sToday").textContent=d+"/29";$("#sHot").textContent=hotList().length;
  $("#rng").innerHTML='<button data-a="rng" data-r="all" class="'+(st.rng==="all"?"on":"")+'">Tất cả</button>'+ROOMS.map(r=>'<button data-a="rng" data-r="'+r.k+'" class="'+(st.rng===r.k?"on":"")+'">'+r.k+" "+r.a+(r.b>r.a?"–"+r.b:"")+"</button>").join("")+(st.rng[0]==="v"?'<button class="on" data-a="rng" data-r="'+st.rng+'">Câu '+st.rng.slice(1)+"</button>":"");
  $("#tabs").innerHTML=MODES.map(([k,t])=>'<button data-a="mode" data-m="'+k+'" class="'+(st.mode===k?"on":"")+'">'+t+"</button>").join("");
 }
+/* ---------- letter engine ---------- */
+function leStart(items,opts){S.le={items,pos:0,tries:0,bad:new Set(),t0:Date.now(),opts:opts||{},end:null}}
+function leHTML(showNums){const L=S.le;let h='<div class="lebox" id="leBox" data-a="leFocus" aria-label="Khung gõ chữ cái đầu">';let last=0;L.items.forEach((w,k)=>{if(w.n!==last){if(last)h+="</p>";h+='<p class="vt lp'+(k>L.pos?" fut":"")+'" id="lp'+k+'" style="margin:0 0 6px">'+(showNums?'<span class="vn">'+w.n+"</span>":"");last=w.n}const t=W(w.n)[w.i];const cls=k<L.pos?(L.bad.has(k)?" bad":" ok"):(k===L.pos?" cur":" fut");h+='<span id="le'+k+'" class="lw'+cls+'">'+(k<L.pos?esc(t):"")+"</span> "});h+='</p></div><input id="leIn" class="lein" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" aria-label="Gõ chữ cái đầu">';h+='<div class="kbd" id="kbd">'+"qwertyuiopasdfghjklzxcvbnm".split("").map(c=>'<button data-a="leKey" data-k="'+c+'" tabindex="-1">'+c+"</button>").join("")+"</div>";return h}
+function leKey(ch){const L=S.le;if(!L||L.pos>=L.items.length)return;const got=base(ch);if(!/^[a-z0-9]$/.test(got))return;const w=L.items[L.pos];const t=W(w.n)[w.i];const exp=base(parts(t).core.charAt(0));if(got===exp){recordOk(w.n,w.i);leAdv()}else{L.tries++;const box=$("#leBox");if(box){box.classList.remove("shake");void box.offsetWidth;box.classList.add("shake")}if(!L.bad.has(L.pos)){L.bad.add(L.pos);recordErr(w.n,w.i)}if(L.tries>=2)leAdv()}}
+function leAdv(){const L=S.le;const k=L.pos;const w=L.items[k];const sp=$("#le"+k);if(sp){sp.textContent=W(w.n)[w.i];sp.className="lw "+(L.bad.has(k)?"bad":"ok")}L.pos++;L.tries=0;if(L.pos<L.items.length){const nx=$("#le"+L.pos);if(nx)nx.className="lw cur";const p=$("#lp"+L.pos);if(p)p.classList.remove("fut");if(nx)nx.scrollIntoView({block:"nearest"})}else{L.end=Date.now();if(L.opts.done)L.opts.done()}}
+const items=list=>list.flatMap(n=>W(n).map((_,i)=>({n,i})));
+function leFocus(){const i=$("#leIn");if(i){try{i.focus({preventScroll:true})}catch(e){i.focus()}}}
+function leSummary(){const L=S.le;const per={};L.items.forEach((w,k)=>{per[w.n]=per[w.n]||{t:0,b:0};per[w.n].t++;if(L.bad.has(k))per[w.n].b++});return per}
+/* ---------- modes ---------- */
 const M={};
-M.review=()=>{
- let q=R().filter(isDue).sort((a,b)=>box(a)-box(b)||a-b);
- if(S.rev.extra)q=R().slice().sort((a,b)=>box(a)-box(b)||a-b);
- if(!q.length)return '<h2>Đã ôn xong '+esc(rngLabel())+' hôm nay</h2><p class="lead">Mai quay lại, các câu đến hạn sẽ hiện ở đây. Muốn luyện thêm thì bấm nút dưới, tiến độ vẫn được ghi.</p><button class="btn" data-a="revExtra">Ôn thêm các câu yếu nhất</button>';
- if(!S.rev.n||!q.includes(S.rev.n))S.rev={n:q[0],extra:S.rev.extra};
- const n=S.rev.n,r=roomOf(n);
- return '<p class="lead">Còn '+q.length+' câu trong '+esc(rngLabel())+'. Đọc thuộc lòng to hoặc trong đầu trước, rồi mới bấm Hiện đáp án và tự chấm thật lòng.</p><div class="card"><p class="lbl">Phòng '+r.k+" · "+esc(r.name)+'</p><p class="big">Câu '+n+'</p><p class="cue">'+esc(CUE[n][0])+"</p>"+(S.rev.hint?'<p class="vt" style="margin-top:12px">'+W(n).map(t=>'<span class="tk f">'+esc(fl(t))+"</span>").join(" ")+"</p>":"")+(S.rev.show?'<p class="vt" style="margin-top:14px">'+hl(n)+"</p>":"")+'<div class="row" style="margin-top:16px">'+(S.rev.show?'<button class="btn bad" data-a="rate" data-q="0">Quên, ôn lại</button><button class="btn alt" data-a="rate" data-q="1">Gần đúng</button><button class="btn ok" data-a="rate" data-q="2">Đúng từng chữ</button>':(S.rev.hint?"":'<button class="btn alt" data-a="revHint">Gợi ý chữ cái đầu</button>')+'<button class="btn" data-a="revShow">Hiện đáp án</button>')+"</div></div>";
+M.today=()=>{
+ const L=daysLeft();const r=R();
+ const q=r.filter(n=>!doneT(n)).sort((a,b)=>box(a)-box(b)||a-b);
+ let plan;
+ if(L===null)plan=[["Sáng","Chạy nguội cả 29 câu trước khi nhìn chữ.","letters"],["Trưa","Điểm nóng, rồi phòng yếu nhất: Xóa dần → Gõ chữ cái.","hot"],["Tối","Nối câu cho cả 28 chỗ nối, rồi một lượt đọc to cả đoạn. Đi ngủ.","joins"]];
+ else if(L<=0)plan=[["Sáng ngày thi","Một lượt đọc to từ câu 1 với tốc độ thi. Xem Bẫy & mẹo 3 phút. Không học gì mới.","traps"]];
+ else if(L===1)plan=[["Sáng","Thi thật đúng thể thức, bấm giờ.","exam"],["Trưa","Điểm nóng chỉ với chữ sai sáng nay. Bẫy & mẹo một lượt.","hot"],["Tối","Hai lượt sạch cả 29 câu rồi dừng. Ngủ đúng giờ.","letters"]];
+ else if(L===2)plan=[["Sáng","Chạy nguội: Gõ chữ cái liên tục 1–29.","letters"],["Trưa","Điểm nóng, chế độ Dồn dần qua 7 phòng, Bẫy & mẹo.","hot"],["Chiều","Nghe & đáp phòng E–G khi đi bộ.","listen"],["Tối","Bẫy & mẹo, một lượt Gõ chữ cái, một lượt đọc to.","traps"]];
+ else if(L===3)plan=[["Sáng","Chạy nguội cả 29 câu, đọc to, bấm đánh dấu chữ sai ở Thi thật.","exam"],["Trưa","Hai phòng yếu nhất: Xóa dần đến 100% → Gõ chữ cái, mỗi câu 3 lần sạch.","fade"],["Chiều","Nghe & đáp phòng A–D.","listen"],["Tối","Nối câu cả 28 chỗ nối, một lượt đọc to cả đoạn.","joins"]];
+ else plan=[["Sáng","Chạy nguội cả 29 câu (Gõ chữ cái liên tục).","letters"],["Trưa","Hai phòng yếu nhất tới khi mỗi câu đạt 3 lần sạch. Bẫy & mẹo.","fade"],["Tối","Nối câu và một lượt đọc to cả đoạn. Đi ngủ.","joins"]];
+ let card;
+ if(!q.length)card='<div class="card"><p class="big">Đã đạt hết '+esc(rngLabel())+' hôm nay</p><p class="lead">Luyện thêm vẫn tốt: làm Thi thật hoặc Điểm nóng.</p></div>';
+ else{if(!S.rev.n||!q.includes(S.rev.n))S.rev={n:q[0]};const n=S.rev.n,rm=roomOf(n);
+  card='<div class="card"><div class="row sp"><p class="lbl">Phòng '+rm.k+" · "+esc(rm.name)+' · cần '+need(n)+' lần sạch, đã có '+cleanT(n)+'</p><span class="pill r">Còn '+q.length+' câu</span></div><p class="big">Câu '+n+'</p><p class="cue">'+esc(CUE[n][0])+'</p>'+(S.rev.hint?'<p class="vt" style="margin-top:12px">'+W(n).map(t=>'<span class="tk f">'+esc(fl(t))+"</span>").join(" ")+"</p>":"")+(S.rev.show?'<p class="lbl" style="margin-top:14px">Bấm vào từng chữ anh đã đọc sai, thiếu hoặc đổi chữ, rồi bấm Xong.</p><p class="vt">'+W(n).map((t,i)=>'<button class="mk" data-a="mk" data-i="'+i+'">'+esc(t)+"</button>").join(" ")+'</p><div class="row" style="margin-top:14px"><button class="btn" data-a="revDone">Xong</button></div>':'<div class="row" style="margin-top:16px">'+(S.rev.hint?"":'<button class="btn alt" data-a="revHint">Gợi ý chữ cái đầu (tính là sai)</button>')+'<button class="btn" data-a="revShow">Đã đọc xong, hiện đáp án</button></div>')+"</div>"}
+ return '<div class="two"><div class="card"><p class="lbl">Ngày thi</p><div class="row"><input type="date" id="dl" value="'+esc(st.deadline||"")+'"><span>'+(L===null?"Nhập ngày thi để có kế hoạch theo ngày.":(L>0?"Còn <b>"+L+"</b> ngày. Mỗi câu được ôn mỗi ngày.":(L===0?"<b>Hôm nay thi.</b>":"Ngày thi đã qua.")))+'</span></div><div class="plan" style="margin-top:10px">'+plan.map(([t,d,m])=>'<div class="blk"><b>'+t+"</b><div>"+esc(d)+' <button class="go" data-a="mode" data-m="'+m+'">Mở</button></div></div>').join("")+'</div></div>'+card+"</div>";
 };
-M.read=()=>'<p class="lead">Nghe và đọc theo. Bấm số câu để nghe riêng câu đó. Giọng đọc dùng giọng tiếng Việt có sẵn trên máy.</p><div class="row"><button class="btn" data-a="playAll">Nghe '+esc(rngLabel())+'</button><button class="btn alt" data-a="stop">Dừng</button><label class="opt">Tốc độ <select id="spd"><option value=".75">Chậm</option><option value=".9" selected>Vừa</option><option value="1.1">Nhanh</option></select></label><label class="opt"><input type="checkbox" id="hk"'+(S.hk?" checked":"")+'> Tô móc nhớ</label></div><div>'+R().map(n=>'<div class="vr" id="r'+n+'"><button class="num" data-a="play" data-n="'+n+'" aria-label="Nghe câu '+n+'">'+n+'</button><p class="vt">'+(S.hk?hl(n):esc(V[n-1]))+"</p></div>").join("")+"</div>";
-M.palace=()=>{
- const rs=ROOMS.filter(r=>R().some(n=>n>=r.a&&n<=r.b));
- return '<p class="lead">Đi qua bảy phòng theo thứ tự. Mỗi câu gắn với một cảnh. Nhắm mắt đi lại từ cổng đến đồi, đến mỗi cảnh thì đọc câu của nó. Chữ tô vàng là móc nhớ.</p><div class="rooms">'+rs.map(r=>{let li="";for(let n=r.a;n<=r.b;n++){if(!R().includes(n))continue;li+='<li><span class="n">'+n+"</span><div><p>"+esc(CUE[n][0])+'</p><p class="hooks">'+CUE[n][1].map(h=>"<mark>"+esc(h)+"</mark>").join("")+'</p><details><summary>Xem câu '+n+'</summary><p class="vt">'+hl(n)+"</p></details></div></li>"}return '<div class="rm"><div class="rmh"><span class="L">'+r.k+"</span><div><h3>"+esc(r.name)+"</h3><p>"+esc(r.tip)+"</p></div></div><ol>"+li+"</ol></div>"}).join("")+'</div><h2 style="margin:28px 0 10px">Thang chữ mở đầu</h2><p class="lead">Chữ đầu của mỗi câu, theo phòng. Đọc dọc từ trên xuống để nhớ thứ tự câu.</p><div class="scroll"><table><thead><tr><th>Phòng</th><th>Chữ mở đầu từng câu</th></tr></thead><tbody>'+ROOMS.map(r=>{let c=[];for(let n=r.a;n<=r.b;n++)c.push("<b>"+n+"</b> "+esc(W(n).slice(0,2).join(" ")));return "<tr><td>"+r.k+"</td><td>"+c.join(" · ")+"</td></tr>"}).join("")+"</tbody></table></div>";
+M.letters=()=>{
+ const r=R();const lt=S.lt;
+ if(!S.le||S.le.kind!=="lt"||S.le.key!==st.rng+lt.mode+lt.stage){let list=r;if(lt.mode==="build")list=r.slice(0,Math.min(lt.stage+1,r.length));leStart(items(list),{done:ltDone});S.le.kind="lt";S.le.key=st.rng+lt.mode+lt.stage}
+ const L=S.le;const fin=L.end!==null;
+ let res="";if(fin){const per=leSummary();const bad=L.bad.size;res='<div class="card" style="margin-top:14px"><div class="row sp"><p class="score">'+(L.items.length-bad)+" / "+L.items.length+'</p><span class="lbl">'+fmt(L.end-L.t0)+"</span></div>"+'<p class="lead" style="margin-top:8px">'+(bad?"Chữ đỏ là chữ sai, đã ghi vào Điểm nóng.":"Sạch hoàn toàn.")+" Câu sạch: "+(Object.keys(per).filter(n=>!per[n].b).join(", ")||"chưa có, chạy lại để đạt câu sạch")+"</p>"+'<div class="row"><button class="btn" data-a="ltAgain">'+(lt.mode==="build"&&lt.stage<r.length-1?"Bước tiếp: thêm câu "+r[Math.min(lt.stage+1,r.length-1)]:"Chạy lại")+'</button>'+(bad?'<button class="btn alt" data-a="mode" data-m="hot">Luyện chữ sai</button>':"")+"</div></div>"}
+ return '<p class="lead">Với mỗi chữ, gõ <b>chữ cái đầu</b> (không cần dấu, đ gõ d). Đúng thì chữ hiện ra; sai thì khung rung, sai lần 2 thì chữ hiện màu đỏ và được ghi lại. Nói thầm cả chữ trong lúc gõ. Trên điện thoại dùng bàn phím dưới khung.</p><div class="row" style="margin-bottom:10px"><div class="seg"><button data-a="ltMode" data-m="run" class="'+(lt.mode==="run"?"on":"")+'">Liên tục '+esc(rngLabel())+'</button><button data-a="ltMode" data-m="build" class="'+(lt.mode==="build"?"on":"")+'">Dồn dần (1, 1–2, 1–3…)</button></div><label class="opt"><input type="checkbox" id="ltNum"'+(S.ltNum?" checked":"")+'> Hiện số câu</label><span class="pill">'+(lt.mode==="build"?"Bước "+(lt.stage+1)+"/"+r.length+" · ":"")+(L.items.length)+' chữ</span></div>'+leHTML(!!S.ltNum)+res;
 };
-M.letters=()=>'<p class="lead">Mỗi chữ chỉ còn chữ cái đầu. Đọc to cả câu từ các chữ cái, bấm một chữ để xem chữ thật. Đây là cách nhanh nhất để đi từ "nhớ ý" đến "nhớ từng chữ".</p><div class="row"><button class="btn alt" data-a="allClose">Ẩn lại hết</button></div>'+R().map(n=>'<div class="vr"><span class="num" style="display:grid;place-items:center">'+n+'</span><p class="vt">'+W(n).map(t=>'<span class="tk f" data-a="peek" data-w="'+esc(t)+'" data-f="'+esc(fl(t))+'">'+esc(fl(t))+"</span>").join(" ")+'</p><button class="btn alt play" data-a="rowOpen" data-n="'+n+'">Hiện</button></div>').join("");
-const LV=[0,30,50,70,85,100];
-const hsh=(n,i)=>{let x=(n*73856093)^(i*19349663)^(n*i*83492791);x=(x^(x>>>13))*1274126177;x^=x>>>16;return Math.abs(x)%100};
-M.fade=()=>'<p class="lead">Mỗi mức ẩn thêm chữ. Đọc to cả câu, chữ nào không nhớ thì bấm vào để xem. Lên mức tiếp theo khi đọc trơn tru. Mức cuối ẩn 100%.</p><div class="seg" style="margin-bottom:10px">'+LV.map((p,i)=>'<button data-a="fadeLv" data-l="'+i+'" class="'+(S.fade===i?"on":"")+'">'+p+"%</button>").join("")+"</div>"+R().map(n=>'<div class="vr"><span class="num" style="display:grid;place-items:center">'+n+'</span><p class="vt">'+W(n).map((t,i)=>hsh(n,i)<LV[S.fade]?'<span class="tk h" data-a="peek" data-w="'+esc(t)+'" data-f="'+"_".repeat(Math.max(2,Math.min(9,parts(t).core.length)))+parts(t).trail+'">'+"_".repeat(Math.max(2,Math.min(9,parts(t).core.length)))+esc(parts(t).trail)+"</span>":esc(t)).join(" ")+'</p><button class="btn alt play" data-a="rowOpen" data-n="'+n+'">Hiện</button></div>').join("");
-const FL=[["Dễ",4],["Vừa",2],["Khó",1]];
-M.fill=()=>'<p class="lead">Gõ chữ còn thiếu vào từng ô rồi bấm Kiểm tra. Ô xanh là đúng; ô đỏ hiện chữ đúng bên cạnh. Bấm Tab để sang ô kế tiếp.</p><div class="row" style="margin-bottom:12px"><div class="seg">'+FL.map((f,i)=>'<button data-a="fillLv" data-l="'+i+'" class="'+(S.fill===i?"on":"")+'">'+f[0]+"</button>").join("")+'</div><button class="btn" data-a="fillCheck">Kiểm tra</button><button class="btn alt" data-a="fillReset">Làm lại</button><span id="fillRes" class="pill" hidden></span></div>'+R().map(n=>{const k=FL[S.fill][1];return '<div class="vr"><span class="num" style="display:grid;place-items:center">'+n+'</span><p class="vt">'+W(n).map((t,i)=>{const p=parts(t);if(p.core.length>=2&&(i+n)%k===0)return esc(p.lead)+'<input class="bl" data-ans="'+esc(p.core)+'" data-n="'+n+'" size="'+Math.max(3,p.core.length)+'" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="chữ thiếu">'+'<span class="fix"></span>'+esc(p.trail);return esc(t)}).join(" ")+"</p><span></span></div>"}).join("");
-M.type=()=>{
- const r=R();if(!S.typeN||!r.includes(S.typeN))S.typeN=r[0];
- const n=S.typeN;const all=S.typeAll&&r.length>1;
- return '<p class="lead">Gõ lại từ trí nhớ rồi bấm Chấm. Chữ đỏ gạch sóng là chữ thiếu hoặc sai; chữ gạch ngang là chữ thừa. Muốn chấm khắt khe như đi thi thì bỏ chọn "Bỏ qua dấu câu".</p><div class="row" style="margin-bottom:12px"><label class="opt">Câu <select id="tv">'+r.map(x=>'<option value="'+x+'"'+(x===n?" selected":"")+">"+x+"</option>").join("")+'</select></label><button class="btn alt" data-a="typeRand">Câu ngẫu nhiên</button>'+(r.length>1?'<label class="opt"><input type="checkbox" id="tAll"'+(S.typeAll?" checked":"")+"> Gõ cả "+esc(rngLabel())+"</label>":"")+'</div><div class="card"><p class="big">'+(all?"Câu "+r[0]+"–"+r[r.length-1]:"Câu "+n)+"</p>"+(all?"":'<p class="cue">'+esc(CUE[n][0])+"</p>")+(S.hint&&!all?'<p class="vt" style="margin-top:10px">'+W(n).map(t=>'<span class="tk f">'+esc(fl(t))+"</span>").join(" ")+"</p>":"")+'<textarea id="ta" placeholder="Gõ lại'+(all?" các câu, không cần số câu":" câu "+n)+'" autocapitalize="sentences" spellcheck="false"></textarea><div class="row" style="margin-top:10px"><button class="btn" data-a="typeCheck">Chấm</button>'+(all?"":'<button class="btn alt" data-a="typeHint">'+(S.hint?"Ẩn gợi ý":"Gợi ý chữ cái đầu")+"</button>")+'</div><div id="tRes"></div></div>';
+function ltDone(){const L=S.le;const per=leSummary();Object.keys(per).forEach(n=>{n=+n;if(!per[n].b)rate(n,2);else rate(n,per[n].b<=2?1:0)});render()}
+M.hot=()=>{
+ const h=hotList();
+ if(!h.length)return '<div class="card"><p class="big">Chưa có chữ nào hay sai</p><p class="lead">Làm Gõ chữ cái, Thi thật hoặc Điền từ; chữ nào sai sẽ hiện ở đây để luyện riêng.</p><button class="btn" data-a="mode" data-m="letters">Gõ chữ cái</button></div>';
+ if(!S.hd||!S.hd.list.length){S.hd={list:shuf(h.slice(0,24)),i:0,res:null}}
+ const it=S.hd.list[S.hd.i];const ws=W(it.n);const a=Math.max(0,it.i-4),b=Math.min(ws.length,it.i+5);
+ const p=parts(ws[it.i]);
+ const ctx=(a>0?"… ":"")+ws.slice(a,it.i).map(esc).join(" ")+" "+esc(p.lead)+'<input class="bl" id="hdIn" size="'+Math.max(3,p.core.length)+'" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="chữ còn thiếu">'+esc(p.trail)+" "+ws.slice(it.i+1,b).map(esc).join(" ")+(b<ws.length?" …":"");
+ const bars=h.slice(0,10).map(x=>'<div><span>Câu '+x.n+": "+esc(parts(W(x.n)[x.i]).core)+'</span><i style="width:'+Math.min(100,x.c*20)+'%"></i><span>'+x.c+"</span></div>").join("");
+ return '<p class="lead">Những chữ anh hay sai nhất, trộn giữa các câu. Gõ cả chữ (có dấu) rồi Enter. Một chữ được gỡ khỏi danh sách sau 3 lần đúng ở các lượt khác nhau.</p><div class="two"><div class="card"><div class="row sp"><p class="lbl">Câu '+it.n+" · "+(S.hd.i+1)+"/"+S.hd.list.length+'</p><span class="pill r">sai '+it.c+' lần</span></div><p class="vt">'+ctx+'</p><div class="row" style="margin-top:12px">'+(S.hd.res===null?'<button class="btn" data-a="hdCheck">Kiểm tra</button>':'<span class="pill'+(S.hd.res?"":" r")+'">'+(S.hd.res?"Đúng":"Đúng là: "+esc(p.core))+'</span><button class="btn" data-a="hdNext">Tiếp</button>')+'</div></div><div class="card"><p class="lbl">10 chữ sai nhiều nhất</p><div class="bars">'+bars+'</div><button class="btn alt" style="margin-top:12px" data-a="hdClear">Xóa danh sách</button></div></div>';
 };
-function chunks(n){let p=V[n-1].split(/(?<=[,;:.?])\s+/);if(p.length<3){const w=W(n);const k=Math.ceil(w.length/3)||1;p=[];for(let i=0;i<w.length;i+=k)p.push(w.slice(i,i+k).join(" "))}while(p.length>7){let mi=0,best=1e9;for(let i=0;i<p.length-1;i++){const l=p[i].length+p[i+1].length;if(l<best){best=l;mi=i}}p.splice(mi,2,p[mi]+" "+p[mi+1])}return p}
-function newOrd(){const n=pick(R());const c=chunks(n);let pool=shuf(c.map((_,i)=>i));if(c.length>1)while(pool.every((v,i)=>v===i))pool=shuf(pool);S.ord={n,c,pool,ans:[],done:null}}
-M.order=()=>{
- if(!S.ord||!R().includes(S.ord.n))newOrd();const o=S.ord;
- return '<p class="lead">Bấm các mảnh theo đúng thứ tự để ghép lại câu. Bấm mảnh trong khung trên để trả lại.</p><div class="card"><div class="row" style="justify-content:space-between"><p class="big">Câu '+o.n+'</p><span class="pill">Đúng '+S.okC+"/"+S.tot+'</span></div><p class="lbl" style="margin-top:12px">Câu của anh</p><div class="ans">'+o.ans.map((i,k)=>'<button class="pc" data-a="unpick" data-k="'+k+'">'+esc(o.c[i])+"</button>").join("")+'</div><p class="lbl" style="margin-top:12px">Các mảnh</p><div class="pool">'+o.pool.map((i,k)=>'<button class="pc" data-a="pickP" data-k="'+k+'">'+esc(o.c[i])+"</button>").join("")+"</div>"+(o.done===null?"":(o.done?'<p class="pill" style="margin-top:12px">Chính xác</p>':'<p class="note" style="color:var(--bad)">Chưa đúng thứ tự. Câu đúng:</p><p class="vt">'+esc(V[o.n-1])+"</p>"))+'<div class="row" style="margin-top:14px">'+(o.done===null?'<button class="btn" data-a="ordCheck">Kiểm tra</button>':"")+'<button class="btn alt" data-a="ordNext">Câu khác</button></div></div>';
-};
-const st4=n=>W(n).slice(0,4).join(" "),en5=n=>W(n).slice(-5).join(" ");
-function newCh(){const r=R();let pairs=r.filter(n=>n<29&&r.includes(n+1)).map(n=>[n,n+1]);if(!pairs.length)pairs=r.map(n=>n>1?[n-1,n]:[n,n+1]);const [a,b]=pick(pairs);const ty=Math.random()<.65?0:1;const right=ty?en5(a):st4(b);const pool=[];for(let n=1;n<=29;n++){const s=ty?en5(n):st4(n);if(s!==right&&!pool.includes(s))pool.push(s)}S.ch={a,b,ty,opts:shuf([right].concat(shuf(pool).slice(0,3))),right,picked:null}}
-M.chain=()=>{
- if(!S.ch||!(R().includes(S.ch.a)||R().includes(S.ch.b)))newCh();const c=S.ch;
- const q=c.ty?'<p class="lbl">Câu '+c.b+" bắt đầu bằng</p><p class=\"vt\">"+esc(st4(c.b))+' …</p><p class="lbl" style="margin-top:12px">Vậy câu '+c.a+" kết thúc bằng gì?</p>":'<p class="lbl">Câu '+c.a+' kết thúc bằng</p><p class="vt">… '+esc(en5(c.a))+'</p><p class="lbl" style="margin-top:12px">Câu '+c.b+" bắt đầu bằng gì?</p>";
- return '<p class="lead">Luyện chỗ nối giữa hai câu, nơi người thi hay vấp nhất. Nhớ lại trong đầu trước, rồi mới chọn.</p><div class="card"><div class="row" style="justify-content:space-between"><span class="pill">Đúng '+S.okC+"/"+S.tot+"</span></div>"+q+'<div class="opts" style="margin-top:10px">'+c.opts.map((o,i)=>'<button data-a="chPick" data-i="'+i+'" class="'+(c.picked===null?"":(o===c.right?"ok":(c.picked===i?"bad":"")))+'">'+(c.ty?"… ":"")+esc(o)+(c.ty?"":" …")+"</button>").join("")+"</div>"+(c.picked===null?"":'<p class="vt" style="margin-top:14px"><b>'+c.a+".</b> "+esc(V[c.a-1])+" <b>"+c.b+".</b> "+esc(V[c.b-1])+'</p><div class="row" style="margin-top:12px"><button class="btn" data-a="chNext">Tiếp</button></div>')+"</div>";
-};
-function newNm(){const r=R();const n=pick(r);const ty=r.length>=4&&Math.random()<.6?0:1;let opts;if(ty===0)opts=r.slice();else{const others=shuf(Array.from({length:29},(_,i)=>i+1).filter(x=>x!==n)).slice(0,3);opts=shuf([n].concat(others))}S.nm={n,ty,opts,picked:null}}
-M.number=()=>{
- if(!S.nm||!R().includes(S.nm.n))newNm();const m=S.nm;
- const q=m.ty===0?'<p class="lbl">Câu số mấy?</p><p class="vt">'+esc(W(m.n).slice(0,8).join(" "))+" …</p>":'<p class="lbl">Câu '+m.n+" bắt đầu bằng gì?</p>";
- const body=m.ty===0?'<div class="grid" style="margin-top:12px">'+m.opts.map(x=>'<button data-a="nmPick" data-x="'+x+'" class="'+(m.picked===null?"":(x===m.n?"ok":(x===m.picked?"bad":"")))+'">'+x+"</button>").join("")+"</div>":'<div class="opts" style="margin-top:10px">'+m.opts.map(x=>'<button data-a="nmPick" data-x="'+x+'" class="'+(m.picked===null?"":(x===m.n?"ok":(x===m.picked?"bad":"")))+'">'+esc(st4(x))+" …</button>").join("")+"</div>";
- return '<p class="lead">Nếu ban giám khảo đọc số câu và hỏi nội dung, hoặc ngược lại, anh trả lời được ngay.</p><div class="card"><div class="row" style="justify-content:space-between"><span class="pill">Đúng '+S.okC+"/"+S.tot+"</span></div>"+q+body+(m.picked===null?"":'<p class="vt" style="margin-top:14px"><b>'+m.n+".</b> "+esc(V[m.n-1])+'</p><div class="row" style="margin-top:12px"><button class="btn" data-a="nmNext">Tiếp</button></div>')+"</div>";
-};
-M.traps=()=>'<p class="lead">Những cặp câu gần giống nhau là chỗ dễ đọc nhầm chữ nhất. Đọc chậm từng cặp, chú ý chữ khác nhau.</p><div class="stack">'+TRAPS.map(([a,b,note])=>'<div class="card"><div class="trap"><div><small>Câu '+a[1]+"</small>"+esc(a[0])+"</div><div><small>Câu "+b[1]+"</small>"+esc(b[0])+'</div></div><p class="note">'+esc(note)+"</p></div>").join("")+'</div><h2 style="margin:28px 0 10px">Chữ cổ và chính tả cần nhớ</h2><div class="scroll"><table><thead><tr><th>Chữ</th><th>Câu</th><th>Ghi chú</th></tr></thead><tbody>'+SPELL.map(([w,n,t])=>"<tr><td><b>"+esc(w)+"</b></td><td>"+n+"</td><td>"+esc(t)+"</td></tr>").join("")+'</tbody></table></div><p class="note">Gạch nối trong bản này: Ngôi-Lời, Muôn-vật, tối-tăm, thế-gian, soi-sáng, quyền-phép, con-cái, khí-huyết, tình-dục, xác-thịt, vinh-hiển, đầy-dẫy, luật-pháp, Môi-se, Jêsus-Christ, giãi-bày, Giu-đa, tế-lễ, Lê-vi, Giê-ru-sa-lem, Ê-li, tiên-tri, Ê-sai, Pha-ri-si, báp-têm, Bê-tha-ni, Giô-đanh, tội-lỗi.</p>';
-let tick=null;
 M.exam=()=>{
  const e=S.ex;
- if(!e)return '<p class="lead">Mô phỏng phần thi: mỗi lần hiện một số câu, anh đọc thuộc lòng câu đó rồi tự chấm. Câu sai tự quay về Ôn hôm nay, câu đúng được giãn lịch ôn.</p><div class="row"><button class="btn" data-a="exStart" data-o="seq">Theo thứ tự, '+esc(rngLabel())+'</button><button class="btn alt" data-a="exStart" data-o="rand">Ngẫu nhiên</button></div>';
- if(e.i>=e.list.length){const ok=e.list.filter(n=>e.res[n]).length;const bad=e.list.filter(n=>!e.res[n]);return '<div class="card"><p class="lbl">Kết quả · '+fmt(e.end-e.t0)+'</p><p class="score">'+ok+" / "+e.list.length+"</p>"+(bad.length?'<p class="lbl" style="margin-top:14px">Các câu cần luyện lại</p>'+bad.map(n=>'<p class="vt"><b>'+n+".</b> "+hl(n)+"</p>").join(""):'<p class="pill" style="margin-top:12px">Thuộc hết từng chữ</p>')+'<div class="row" style="margin-top:14px"><button class="btn" data-a="exAgain">Thi lại</button></div></div>'}
+ if(!e)return '<p class="lead">Mô phỏng phần thi. Đọc to, không nhìn chữ. Sau mỗi câu bấm Hiện rồi đánh dấu từng chữ sai. Mỗi lần bấm Nhắc bị trừ 1 điểm, giống luật thi Kinh Thánh thường gặp. Hỏi ban tổ chức thể thức thật để chọn đúng.</p><div class="row"><button class="btn" data-a="exStart" data-o="seq">Đọc liền '+esc(rngLabel())+'</button><button class="btn alt" data-a="exStart" data-o="rand">Gọi số câu ngẫu nhiên</button></div>';
+ if(e.i>=e.list.length){const tot=e.list.reduce((s,n)=>s+W(n).length,0);const miss=e.list.reduce((s,n)=>s+(e.miss[n]||[]).length,0);const pts=Math.max(0,tot-miss-e.hints);const bad=e.list.filter(n=>(e.miss[n]||[]).length);return '<div class="card"><p class="lbl">Kết quả · '+fmt(e.end-e.t0)+" · "+e.hints+' lần nhắc</p><p class="score">'+pts+" / "+tot+' điểm</p><p class="lead" style="margin-top:6px">'+(e.list.length-bad.length)+"/"+e.list.length+" câu đúng từng chữ.</p>"+(bad.length?bad.map(n=>'<p class="vt"><span class="vn">'+n+"</span>"+W(n).map((t,i)=>(e.miss[n]||[]).includes(i)?'<span class="hot">'+esc(t)+"</span>":esc(t)).join(" ")+"</p>").join(""):"")+'<div class="row" style="margin-top:14px"><button class="btn" data-a="exAgain">Thi lại</button>'+(bad.length?'<button class="btn alt" data-a="mode" data-m="hot">Luyện chữ sai</button>':"")+"</div></div>"}
  const n=e.list[e.i];
- return '<div class="card"><div class="row" style="justify-content:space-between"><span class="lbl">'+(e.i+1)+" / "+e.list.length+'</span><span class="lbl" id="tm">'+fmt(Date.now()-e.t0)+'</span></div><p class="big">Câu '+n+'</p><p class="note">Đọc to cả câu trước khi bấm.</p>'+(e.show?'<p class="vt" style="margin-top:12px">'+hl(n)+'</p><div class="row" style="margin-top:14px"><button class="btn bad" data-a="exMark" data-ok="0">Sai hoặc thiếu chữ</button><button class="btn ok" data-a="exMark" data-ok="1">Đúng từng chữ</button></div>':'<div class="row" style="margin-top:14px"><button class="btn" data-a="exShow">Hiện đáp án</button></div>')+"</div>";
+ return '<div class="card"><div class="row sp"><span class="lbl">'+(e.i+1)+" / "+e.list.length+" · nhắc "+e.hints+'</span><span class="lbl" id="tm">'+fmt(Date.now()-e.t0)+'</span></div><p class="big">'+(e.o==="seq"&&e.i>0?"Tiếp theo: câu "+n:"Câu "+n)+'</p>'+(e.show?'<p class="lbl" style="margin-top:12px">Bấm từng chữ đã đọc sai hoặc thiếu.</p><p class="vt">'+W(n).map((t,i)=>'<button class="mk" data-a="mk" data-i="'+i+'">'+esc(t)+"</button>").join(" ")+'</p><div class="row" style="margin-top:14px"><button class="btn" data-a="exNext">Xong câu này</button></div>':(e.hintShown?'<p class="vt" style="margin-top:10px">'+W(n).map(t=>'<span class="tk f">'+esc(fl(t))+"</span>").join(" ")+"</p>":"")+'<div class="row" style="margin-top:14px">'+(e.hintShown?"":'<button class="btn alt" data-a="exHint">Nhắc (−1 điểm)</button>')+'<button class="btn" data-a="exShow">Đã đọc xong, hiện đáp án</button></div>')+"</div>";
 };
-const fmt=ms=>{const s=Math.floor(ms/1000);return Math.floor(s/60)+":"+pad(s%60)};
+const st5=n=>W(n).slice(0,5),en5=n=>W(n).slice(-5);
+function newJn(){const r=R();let pairs=r.filter(n=>n<29&&r.includes(n+1)).map(n=>[n,n+1]);if(!pairs.length)pairs=r.map(n=>n>1?[n-1,n]:[n,n+1]);const pri=[[1,2],[4,5],[8,9],[9,10],[13,14],[20,21],[24,25],[23,24],[27,28],[14,15],[25,26],[6,7],[19,20],[22,23]];const hard=pairs.filter(p=>pri.some(q=>q[0]===p[0]));const [a,b]=Math.random()<.5&&hard.length?pick(hard):pick(pairs);const ty=Math.random()<.65?0:1;S.jn={a,b,ty};const its=ty?W(a).slice(-5).map((_,k,arr)=>({n:a,i:W(a).length-arr.length+k})):st5(b).map((_,i)=>({n:b,i}));leStart(its,{done:()=>{S.tot++;if(!S.le.bad.size)S.okC++;render()}});S.le.kind="jn"}
+M.joins=()=>{
+ if(!S.jn||!S.le||S.le.kind!=="jn"||!(R().includes(S.jn.a)||R().includes(S.jn.b)))newJn();const j=S.jn,L=S.le;
+ const q=j.ty?'<p class="lbl">Câu '+j.b+' bắt đầu</p><p class="vt">'+esc(st5(j.b).join(" "))+' …</p><p class="lbl" style="margin-top:12px">Gõ chữ cái đầu của 5 chữ CUỐI câu '+j.a+"</p>":'<p class="lbl">Câu '+j.a+' kết thúc</p><p class="vt">… '+esc(en5(j.a).join(" "))+'</p><p class="lbl" style="margin-top:12px">Gõ chữ cái đầu của 5 chữ ĐẦU câu '+j.b+"</p>";
+ return '<p class="lead">Chỗ nối giữa hai câu là nơi đọc liền hay vấp nhất. Tự nhớ, gõ chữ cái đầu; ưu tiên các chỗ có câu mở đầu giống nhau (1/2, 5/9, 10/14, 21/25, 24/28).</p><div class="card"><div class="row sp"><span class="pill">Sạch '+S.okC+"/"+S.tot+'</span><button class="btn alt" data-a="jnNext">Bỏ qua</button></div>'+q+leHTML(false)+(L.end!==null?'<p class="vt" style="margin-top:14px"><span class="vn">'+j.a+"</span>"+esc(V[j.a-1])+' <span class="vn">'+j.b+"</span>"+esc(V[j.b-1])+'</p><div class="row" style="margin-top:12px"><button class="btn" data-a="jnNext">Tiếp</button></div>':"")+"</div>";
+};
+const CK={"chẳng":"không","không":"chẳng","Chẳng":"Không","Không":"Chẳng"};
+function chSlots(){const o=[];for(let n=1;n<=29;n++)W(n).forEach((t,i)=>{const c=parts(t).core;if(CK[c])o.push({n,i,ans:c})});return o}
+function newTq(kind){let list;if(kind==="ck")list=shuf(chSlots()).map(s=>({n:s.n,i:s.i,opts:shuf([s.ans,CK[s.ans]]),ans:s.ans}));else list=shuf(ARCH).map(([n,w,alt])=>{const ws=W(n);const i=ws.findIndex(t=>t===w||parts(t).core===parts(w).core);return{n,i,opts:shuf([w,alt]),ans:w,alt}});S.tq={kind,list:list.filter(x=>x.i>=0),k:0,picked:null,ok:0}}
+M.traps=()=>{
+ let quiz;const t=S.tq;
+ if(!t)quiz='<div class="row"><button class="btn" data-a="tqStart" data-k="ck">Chẳng hay không? (17 chỗ)</button><button class="btn alt" data-a="tqStart" data-k="ar">Chữ cổ hay chữ hiện đại?</button></div>';
+ else if(t.k>=t.list.length)quiz='<p class="score">'+t.ok+" / "+t.list.length+'</p><div class="row" style="margin-top:10px"><button class="btn" data-a="tqStart" data-k="'+t.kind+'">Làm lại</button><button class="btn alt" data-a="tqStart" data-k="'+(t.kind==="ck"?"ar":"ck")+'">Bài còn lại</button></div>';
+ else{const x=t.list[t.k];const ws=W(x.n);const a=Math.max(0,x.i-6),b=Math.min(ws.length,x.i+6);const blank=t.kind==="ar"&&x.ans.includes(" ")?"____":"____";quiz='<p class="lbl">Câu '+x.n+" · "+(t.k+1)+"/"+t.list.length+'</p><p class="vt">'+(a>0?"… ":"")+ws.slice(a,x.i).map(esc).join(" ")+' <b style="color:var(--wine2)">'+blank+"</b> "+ws.slice(x.i+1,b).map(esc).join(" ")+(b<ws.length?" …":"")+'</p><div class="opts" style="margin-top:10px">'+x.opts.map((o,k)=>'<button data-a="tqPick" data-o="'+k+'" class="'+(t.picked===null?"":(o===x.ans?"ok":(t.picked===k?"bad":"")))+'">'+esc(o)+"</button>").join("")+"</div>"+(t.picked===null?"":'<p class="vt" style="margin-top:10px"><span class="vn">'+x.n+"</span>"+esc(V[x.n-1])+'</p><div class="row" style="margin-top:10px"><button class="btn" data-a="tqNext">Tiếp</button></div>')}
+ return '<div class="card" style="margin-bottom:18px"><p class="lbl">Bài nhanh</p>'+quiz+'</div><h2 style="margin-bottom:10px">Mẹo nhớ của đoạn này</h2><div class="tips" style="margin-bottom:22px">'+[["Luật +4","Bốn cặp câu mở đầu giống nhau, luôn cách nhau 4: 5/9 \"Sự sáng\", 10/14 \"Ngôi-Lời\", 21/25 \"Họ lại hỏi\", 24/28 \"Những\"."],["\"là ai?\" = 1-0-1-2","Câu 19 một lần, 20 không có, 21 một lần, 22 hai lần. Tưởng tượng giơ 1 ngón, nắm tay, 1 ngón, 2 ngón."],["Chẳng hề, chẳng từng, chẳng hề","Câu 5, 10, 11 theo nhịp H-T-H."],["14 đến, 18 ở","\"Con một đến từ nơi Cha\" (14) và \"Con một ở trong lòng Cha\" (18)."],["Đếm chữ lặp","Câu 1 ba \"Ngôi-Lời\"; câu 10 ba \"thế-gian\"; câu 13 bốn \"bởi\" và hai \"sanh\"; câu 15 bốn \"ta\"; câu 25 ba \"chẳng phải\"."],["Chữ đầu câu theo phòng","A: B B M T S · B: C N C · C: S N N N l · D: N G V V C · E: N N H H N · F: N H G Ấ N · G: Q"]].map(([a,b])=>"<div><b>"+esc(a)+"</b>"+esc(b)+"</div>").join("")+'</div><h2 style="margin-bottom:10px">Các cặp dễ nhầm</h2><div class="stack">'+TRAPS.map(([a,b,note])=>'<div class="card"><div class="trap"><div><small>Câu '+a[1]+"</small>"+esc(a[0])+"</div><div><small>Câu "+b[1]+"</small>"+esc(b[0])+'</div></div><p class="note">'+esc(note)+"</p></div>").join("")+'</div><p class="note" style="margin-top:16px">Lưu ý chính tả: bản trên trang này theo đúng chữ anh dán, gồm "giãi-bày" (câu 18) và các gạch nối như Ngôi-Lời, thế-gian. Một số bản điện tử ghi "giải bày" và ít gạch nối hơn. Đọc thuộc thì không khác; nếu có phần thi viết, hỏi ban tổ chức dùng bản in nào.</p>';
+};
+const LV=[0,30,50,70,85,100];
+function rnd(seed){let x=seed>>>0;return()=>{x=(x*1664525+1013904223)>>>0;return x/4294967296}}
+M.fade=()=>{const r=R();return '<p class="lead">Đọc to cả câu, chữ nào không nhớ thì bấm để xem. Mỗi vòng ẩn chữ khác nhau; chữ hay sai luôn bị ẩn. Câu đọc trơn thì bấm "Lên mức".</p><div class="row" style="margin-bottom:10px"><button class="btn" data-a="fadeNew">Vòng mới</button><button class="btn alt" data-a="fadeAll" data-d="1">Tất cả lên mức</button><button class="btn alt" data-a="fadeAll" data-d="-1">Tất cả xuống mức</button></div>'+r.map(n=>{const lv=st.fadeLv[n]||0;const g=rnd(S.fadeSeed*7919+n*104729);return '<div class="vr"><span class="num">'+n+'</span><div><p class="lbl" style="margin:0">Mức '+LV[lv]+'%</p><p class="vt">'+W(n).map((t,i)=>{const hide=(lv>0&&isHot(n,i))||g()*100<LV[lv];if(!hide)return esc(t);const p=parts(t);const f="_".repeat(Math.max(2,Math.min(9,p.core.length)))+p.trail;return '<span class="tk h" data-a="peek" data-w="'+esc(t)+'" data-f="'+esc(f)+'">'+esc(f)+"</span>"}).join(" ")+'</p></div><div class="row play"><button class="btn alt" data-a="fadeLv" data-n="'+n+'" data-d="-1" aria-label="Xuống mức">−</button><button class="btn" data-a="fadeLv" data-n="'+n+'" data-d="1">Lên mức</button></div></div>'}).join("")};
+const FL=[["Dễ",4],["Vừa",2],["Khó",1]];
+M.fill=()=>'<p class="lead">Gõ chữ còn thiếu vào từng ô rồi bấm Kiểm tra (hoặc Enter). Ô đỏ hiện chữ đúng bên cạnh và được ghi vào Điểm nóng.</p><div class="row" style="margin-bottom:12px"><div class="seg">'+FL.map((f,i)=>'<button data-a="fillLv" data-l="'+i+'" class="'+(S.fill===i?"on":"")+'">'+f[0]+"</button>").join("")+'</div><button class="btn" data-a="fillCheck">Kiểm tra</button><button class="btn alt" data-a="fillReset">Làm lại</button><span id="fillRes" class="pill" hidden></span></div>'+R().map(n=>{const k=FL[S.fill][1];return '<div class="vr"><span class="num">'+n+'</span><p class="vt">'+W(n).map((t,i)=>{const p=parts(t);if(p.core.length>=2&&((i+n)%k===0||(S.fill<2&&isHot(n,i))))return esc(p.lead)+'<input class="bl" data-ans="'+esc(p.core)+'" data-n="'+n+'" data-i="'+i+'" size="'+Math.max(3,p.core.length)+'" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="chữ thiếu"><span class="fix"></span>'+esc(p.trail);return esc(t)}).join(" ")+"</p><span></span></div>"}).join("");
+M.type=()=>{
+ const r=R();if(!S.typeN||!r.includes(S.typeN))S.typeN=r[0];const n=S.typeN;const all=S.typeAll&&r.length>1;
+ return '<p class="lead">Gõ lại cả chữ, có dấu, rồi bấm Chấm. Dùng khi phần thi có viết. Bỏ chọn "Bỏ qua dấu câu" để chấm khắt khe từng dấu và gạch nối.</p><div class="row" style="margin-bottom:12px"><label class="opt">Câu <select id="tv">'+r.map(x=>'<option value="'+x+'"'+(x===n?" selected":"")+">"+x+"</option>").join("")+'</select></label><button class="btn alt" data-a="typeRand">Câu ngẫu nhiên</button>'+(r.length>1?'<label class="opt"><input type="checkbox" id="tAll"'+(S.typeAll?" checked":"")+"> Gõ cả "+esc(rngLabel())+"</label>":"")+'</div><div class="card"><p class="big">'+(all?"Câu "+r[0]+"–"+r[r.length-1]:"Câu "+n)+"</p>"+(all?"":'<p class="cue">'+esc(CUE[n][0])+"</p>")+(S.hint&&!all?'<p class="vt" style="margin-top:10px">'+W(n).map(t=>'<span class="tk f">'+esc(fl(t))+"</span>").join(" ")+"</p>":"")+'<textarea id="ta" placeholder="Gõ lại'+(all?" các câu, không cần số câu":" câu "+n)+'" spellcheck="false"></textarea><div class="row" style="margin-top:10px"><button class="btn" data-a="typeCheck">Chấm</button>'+(all?"":'<button class="btn alt" data-a="typeHint">'+(S.hint?"Ẩn gợi ý":"Gợi ý chữ cái đầu")+"</button>")+'</div><div id="tRes"></div></div>';
+};
+M.palace=()=>{
+ const rs=ROOMS.filter(r=>R().some(n=>n>=r.a&&n<=r.b));
+ return '<p class="lead">Lâu đài ký ức giúp nhớ <b>thứ tự</b> câu và ý chính; chữ chính xác thì luyện bằng Gõ chữ cái. Đi từ cổng đến đồi, đến mỗi cảnh thì đọc câu của nó trước khi mở ra xem.</p><div class="rooms">'+rs.map(r=>{let li="";for(let n=r.a;n<=r.b;n++){if(!R().includes(n))continue;li+='<li><span class="n">'+n+"</span><div><p>"+esc(CUE[n][0])+'</p><p class="hooks">'+CUE[n][1].map(h=>"<mark>"+esc(h)+"</mark>").join("")+'</p><details><summary>Xem câu '+n+'</summary><p class="vt">'+hl(n)+"</p></details></div></li>"}return '<div class="rm"><div class="rmh"><span class="L">'+r.k+"</span><div><h3>"+esc(r.name)+"</h3><p>"+esc(r.tip)+"</p></div></div><ol>"+li+"</ol></div>"}).join("")+"</div>";
+};
+M.listen=()=>'<p class="lead">Dùng khi đi bộ, không cần nhìn màn hình. <b>Nghe & đáp</b>: máy đọc số câu, anh đọc to câu đó trong lúc máy chờ, rồi máy đọc câu đúng để anh so. <b>Nghe đọc</b>: chỉ dùng để làm quen; nghe thụ động không giúp thuộc từng chữ.</p><div class="row"><button class="btn" data-a="drill">Nghe & đáp '+esc(rngLabel())+'</button><button class="btn alt" data-a="playAll">Nghe đọc</button><button class="btn alt" data-a="stop">Dừng</button><label class="opt">Chờ <select id="gap"><option value="5">5 giây</option><option value="8">8 giây</option><option value="12">12 giây</option><option value="15">15 giây</option></select></label><label class="opt">Tốc độ <select id="spd"><option value="0.75">Chậm</option><option value="0.9">Vừa</option><option value="1.1">Nhanh</option></select></label></div><div>'+R().map(n=>'<div class="vr" id="r'+n+'"><button class="num" data-a="play" data-n="'+n+'" aria-label="Nghe câu '+n+'">'+n+'</button><p class="vt">'+hotText(n)+"</p></div>").join("")+"</div>";
+function newNm(){const n=pick(R());const ty=Math.random()<.5?0:1;S.nm={n,ty,ans:null};if(ty===1){leStart(st5(n).map((_,i)=>({n,i})),{done:()=>{S.tot++;if(!S.le.bad.size)S.okC++;render()}});S.le.kind="nm"}}
+M.number=()=>{
+ if(!S.nm||!R().includes(S.nm.n)||(S.nm.ty===1&&(!S.le||S.le.kind!=="nm")))newNm();const m=S.nm;
+ let body;if(m.ty===0)body='<p class="lbl">Câu số mấy?</p><p class="vt">'+esc(W(m.n).slice(0,8).join(" "))+' …</p><div class="row" style="margin-top:10px"><input type="number" id="nmIn" min="1" max="29" inputmode="numeric" style="width:110px"'+(m.ans!==null?" disabled":"")+'>'+(m.ans===null?'<button class="btn" data-a="nmCheck">Kiểm tra</button>':'<span class="pill'+(m.ans===m.n?"":" r")+'">'+(m.ans===m.n?"Đúng":"Là câu "+m.n)+"</span>")+"</div>";
+ else body='<p class="big">Câu '+m.n+'</p><p class="lbl" style="margin-top:8px">Gõ chữ cái đầu của 5 chữ đầu</p>'+leHTML(false);
+ const fin=m.ty===0?m.ans!==null:S.le.end!==null;
+ return '<p class="lead">Nếu ban giám khảo gọi số câu, anh phải mở đầu ngay. Tự nhớ, không có lựa chọn sẵn.</p><div class="card"><div class="row sp"><span class="pill">Đúng '+S.okC+"/"+S.tot+'</span><button class="btn alt" data-a="nmNext">Bỏ qua</button></div>'+body+(fin?'<p class="vt" style="margin-top:14px"><span class="vn">'+m.n+"</span>"+esc(V[m.n-1])+'</p><div class="row" style="margin-top:12px"><button class="btn" data-a="nmNext">Tiếp</button></div>':"")+"</div>";
+};
+let tick=null;
 function render(){if(tick){clearInterval(tick);tick=null}$("#view").innerHTML=M[st.mode]();if(st.mode==="exam"&&S.ex&&S.ex.i<S.ex.list.length)tick=setInterval(()=>{const t=$("#tm");if(t)t.textContent=fmt(Date.now()-S.ex.t0)},1000);bindView()}
-function bindView(){const tv=$("#tv");if(tv)tv.onchange=()=>{S.typeN=+tv.value;render()};const ta=$("#tAll");if(ta)ta.onchange=()=>{S.typeAll=ta.checked;render()};const sp=$("#spd");if(sp){sp.value=String(S.rate);sp.onchange=()=>{S.rate=+sp.value}}const hk=$("#hk");if(hk)hk.onchange=()=>{S.hk=hk.checked;render()}}
+function bindView(){
+ const tv=$("#tv");if(tv)tv.onchange=()=>{S.typeN=+tv.value;render()};
+ const ta=$("#tAll");if(ta)ta.onchange=()=>{S.typeAll=ta.checked;render()};
+ const sp=$("#spd");if(sp){sp.value=String(S.rate);sp.onchange=()=>{S.rate=+sp.value}}
+ const gp=$("#gap");if(gp){gp.value=String(S.gap);gp.onchange=()=>{S.gap=+gp.value}}
+ const dl=$("#dl");if(dl)dl.onchange=()=>{st.deadline=dl.value||null;save();drawTop();render()};
+ const ln=$("#ltNum");if(ln)ln.onchange=()=>{S.ltNum=ln.checked;render()};
+ const li=$("#leIn");if(li){li.addEventListener("input",()=>{if(li.dataset.c)return;const v=li.value;li.value="";for(const ch of v)leKey(ch)});li.addEventListener("compositionstart",()=>{li.dataset.c="1"});li.addEventListener("compositionend",()=>{delete li.dataset.c;const v=li.value;li.value="";for(const ch of v)leKey(ch)});if(S.le&&S.le.end===null&&window.matchMedia("(pointer:fine)").matches)leFocus()}
+ const hd=$("#hdIn");if(hd){hd.focus();hd.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();S.hd.res===null?A.hdCheck():A.hdNext()}}}
+ const ni=$("#nmIn");if(ni){ni.focus();ni.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();A.nmCheck()}}}
+}
 let voices=[];const hasTTS="speechSynthesis" in window;if(hasTTS){const lv=()=>{voices=speechSynthesis.getVoices()};lv();speechSynthesis.onvoiceschanged=lv}
-function say(list){if(!hasTTS){toast("Trình duyệt này không đọc to được.");return}speechSynthesis.cancel();S.speaking=true;const vi=voices.find(v=>/^vi/i.test(v.lang));if(!vi)toast("Máy chưa có giọng tiếng Việt, sẽ dùng giọng mặc định.");const go=k=>{document.querySelectorAll(".vr.now").forEach(x=>x.classList.remove("now"));if(k>=list.length||!S.speaking)return;const row=$("#r"+list[k]);if(row){row.classList.add("now");row.scrollIntoView({block:"nearest",behavior:"smooth"})}const u=new SpeechSynthesisUtterance(V[list[k]-1]);u.lang="vi-VN";if(vi)u.voice=vi;u.rate=S.rate;u.onend=()=>go(k+1);speechSynthesis.speak(u)};go(0)}
+function utter(text,cb){const u=new SpeechSynthesisUtterance(text);u.lang="vi-VN";const vi=voices.find(v=>/^vi/i.test(v.lang));if(vi)u.voice=vi;u.rate=S.rate;u.onend=cb;u.onerror=cb;speechSynthesis.speak(u)}
+function mark(n){document.querySelectorAll(".vr.now").forEach(x=>x.classList.remove("now"));const row=$("#r"+n);if(row){row.classList.add("now");row.scrollIntoView({block:"nearest",behavior:"smooth"})}}
+function say(list){if(!hasTTS){toast("Trình duyệt này không đọc to được.");return}speechSynthesis.cancel();S.speaking=true;if(!voices.some(v=>/^vi/i.test(v.lang)))toast("Máy chưa có giọng tiếng Việt, sẽ dùng giọng mặc định.");const go=k=>{if(k>=list.length||!S.speaking){mark(0);return}mark(list[k]);utter(V[list[k]-1],()=>go(k+1))};go(0)}
+let drillT=null;
+function drill(list){if(!hasTTS){toast("Trình duyệt này không đọc to được.");return}speechSynthesis.cancel();clearTimeout(drillT);S.speaking=true;const go=k=>{if(k>=list.length||!S.speaking){mark(0);return}const n=list[k];mark(n);utter("Câu "+n,()=>{if(!S.speaking)return;drillT=setTimeout(()=>{if(!S.speaking)return;utter(V[n-1],()=>{drillT=setTimeout(()=>go(k+1),900)})},S.gap*1000)})};go(0)}
+const markedIdx=()=>[...document.querySelectorAll(".mk.x")].map(b=>+b.dataset.i);
 const A={
- mode:b=>{st.mode=b.dataset.m;save();drawTop();render();window.scrollTo({top:$("#tabs").offsetTop-4})},
- rng:b=>{st.rng=b.dataset.r;save();S.rev={};S.ord=null;S.ch=null;S.nm=null;S.ex=null;S.typeN=null;drawTop();render()},
- revHint:()=>{S.rev.hint=true;render()},revShow:()=>{S.rev.show=true;render()},revExtra:()=>{S.rev={extra:true};render()},
- rate:b=>{rate(S.rev.n,+b.dataset.q);const ex=S.rev.extra;S.rev={extra:ex};if(ex){const q=R().slice().sort((a,c)=>box(a)-box(c)||a-c);S.rev.n=q[0]}render()},
- play:b=>say([+b.dataset.n]),playAll:()=>say(R()),stop:()=>{S.speaking=false;if(hasTTS)speechSynthesis.cancel();document.querySelectorAll(".vr.now").forEach(x=>x.classList.remove("now"))},
+ mode:b=>{st.mode=b.dataset.m;save();S.okC=0;S.tot=0;drawTop();render();window.scrollTo({top:$("#tabs").offsetTop-4})},
+ rng:b=>{st.rng=b.dataset.r;save();S.rev={};S.le=null;S.jn=null;S.nm=null;S.ex=null;S.typeN=null;S.lt.stage=0;S.okC=0;S.tot=0;drawTop();render()},
+ revHint:()=>{S.rev.hint=true;render()},revShow:()=>{S.rev.show=true;render()},
+ mk:b=>b.classList.toggle("x"),
+ revDone:()=>{const n=S.rev.n;const m=markedIdx();m.forEach(i=>recordErr(n,i));if(!m.length)W(n).forEach((_,i)=>recordOk(n,i));rate(n,m.length===0&&!S.rev.hint?2:(m.length<=2?1:0));S.rev={};render()},
+ leFocus:()=>leFocus(),leKey:b=>{leKey(b.dataset.k)},
+ ltMode:b=>{S.lt={mode:b.dataset.m,stage:0};S.le=null;render()},
+ ltAgain:()=>{const r=R();if(S.lt.mode==="build"&&S.lt.stage<r.length-1)S.lt.stage++;S.le=null;render()},
+ hdCheck:()=>{const it=S.hd.list[S.hd.i];const want=parts(W(it.n)[it.i]).core;const v=$("#hdIn").value;const ok=toks(v).join(" ")===toks(want).join(" ");S.hd.res=ok;if(ok)recordOk(it.n,it.i);else recordErr(it.n,it.i);render()},
+ hdNext:()=>{S.hd.i++;S.hd.res=null;if(S.hd.i>=S.hd.list.length)S.hd=null;drawTop();render()},
+ hdClear:()=>{st.err={};save();S.hd=null;drawTop();render()},
+ exStart:b=>{const r=R();S.ex={o:b.dataset.o,list:b.dataset.o==="rand"?shuf(r):r.slice(),i:0,show:false,hintShown:false,hints:0,miss:{},t0:Date.now()};render()},
+ exHint:()=>{S.ex.hintShown=true;S.ex.hints++;render()},
+ exShow:()=>{S.ex.show=true;render()},
+ exNext:()=>{const e=S.ex,n=e.list[e.i];const m=markedIdx();e.miss[n]=m;m.forEach(i=>recordErr(n,i));rate(n,m.length===0&&!e.hintShown?2:(m.length<=2?1:0));e.i++;e.show=false;e.hintShown=false;if(e.i>=e.list.length)e.end=Date.now();render()},
+ exAgain:()=>{S.ex=null;render()},
+ jnNext:()=>{newJn();render()},
+ tqStart:b=>{newTq(b.dataset.k);render()},
+ tqPick:b=>{const t=S.tq;if(t.picked!==null)return;t.picked=+b.dataset.o;const x=t.list[t.k];if(x.opts[t.picked]===x.ans)t.ok++;else recordErr(x.n,x.i);render()},
+ tqNext:()=>{S.tq.k++;S.tq.picked=null;render()},
+ fadeNew:()=>{S.fadeSeed++;render()},
+ fadeLv:b=>{const n=+b.dataset.n;st.fadeLv[n]=Math.max(0,Math.min(5,(st.fadeLv[n]||0)+ +b.dataset.d));save();S.fadeSeed++;render()},
+ fadeAll:b=>{R().forEach(n=>{st.fadeLv[n]=Math.max(0,Math.min(5,(st.fadeLv[n]||0)+ +b.dataset.d))});save();S.fadeSeed++;render()},
  peek:b=>{const o=b.classList.toggle("open");b.textContent=o?b.dataset.w:b.dataset.f},
- rowOpen:b=>{b.closest(".vr").querySelectorAll(".tk").forEach(t=>{t.classList.add("open");t.textContent=t.dataset.w})},
- allClose:()=>{document.querySelectorAll(".tk.open").forEach(t=>{t.classList.remove("open");t.textContent=t.dataset.f})},
- fadeLv:b=>{S.fade=+b.dataset.l;render()},
  fillLv:b=>{S.fill=+b.dataset.l;render()},fillReset:()=>render(),
- fillCheck:()=>{const ins=[...document.querySelectorAll(".bl")];let ok=0;const per={};ins.forEach(i=>{const a=toks(i.dataset.ans).join(" "),v=toks(i.value).join(" ");const g=a===v;i.classList.toggle("ok",g);i.classList.toggle("bad",!g);i.nextElementSibling.textContent=g?"":" "+i.dataset.ans;if(g)ok++;const n=i.dataset.n;per[n]=per[n]===undefined?g:per[n]&&g});const r=$("#fillRes");r.hidden=false;r.textContent=ok+" / "+ins.length+" chữ đúng";if(S.fill===2)Object.keys(per).forEach(n=>{if(per[n])rate(+n,2)})},
+ fillCheck:()=>{const ins=[...document.querySelectorAll(".bl[data-ans]")];let ok=0;const per={};ins.forEach(i=>{const g=toks(i.dataset.ans).join(" ")===toks(i.value).join(" ");i.classList.toggle("ok",g);i.classList.toggle("bad",!g);i.nextElementSibling.textContent=g?"":" "+i.dataset.ans;const n=+i.dataset.n,ix=+i.dataset.i;if(g){ok++;recordOk(n,ix)}else if(i.value.trim())recordErr(n,ix);per[n]=per[n]===undefined?g:per[n]&&g});const r=$("#fillRes");r.hidden=false;r.textContent=ok+" / "+ins.length+" chữ đúng";if(S.fill===2)Object.keys(per).forEach(n=>{if(per[n])rate(+n,2)});drawTop()},
  typeRand:()=>{S.typeN=pick(R());S.typeAll=false;S.hint=false;render()},typeHint:()=>{S.hint=!S.hint;const v=$("#ta").value;render();$("#ta").value=v},
  typeCheck:()=>{const r=R();const all=S.typeAll&&r.length>1;const exp=all?r.map(n=>V[n-1]).join(" "):V[S.typeN-1];const d=diff(toks(exp),toks($("#ta").value));$("#tRes").innerHTML='<p class="score" style="margin-top:14px">'+d.score+'%</p>'+showDiff(d)+'<p class="lbl" style="margin-top:10px">Bản đúng</p><p class="vt">'+esc(exp)+"</p>";if(!all)rate(S.typeN,d.score===100?2:d.score>=85?1:0);else if(d.score===100)r.forEach(n=>rate(n,2))},
- pickP:b=>{const o=S.ord;if(o.done!==null)return;const k=+b.dataset.k;o.ans.push(o.pool[k]);o.pool.splice(k,1);render()},
- unpick:b=>{const o=S.ord;if(o.done!==null)return;const k=+b.dataset.k;o.pool.push(o.ans[k]);o.ans.splice(k,1);render()},
- ordCheck:()=>{const o=S.ord;if(o.pool.length){toast("Còn mảnh chưa xếp.");return}o.done=o.ans.map(i=>o.c[i]).join(" ")===V[o.n-1];S.tot++;if(o.done)S.okC++;render()},
- ordNext:()=>{newOrd();render()},
- chPick:b=>{const c=S.ch;if(c.picked!==null)return;c.picked=+b.dataset.i;S.tot++;if(c.opts[c.picked]===c.right)S.okC++;render()},
- chNext:()=>{newCh();render()},
- nmPick:b=>{const m=S.nm;if(m.picked!==null)return;m.picked=+b.dataset.x;S.tot++;if(m.picked===m.n)S.okC++;render()},
- nmNext:()=>{newNm();render()},
- exStart:b=>{const r=R();S.ex={list:b.dataset.o==="rand"?shuf(r):r.slice(),i:0,show:false,res:{},t0:Date.now()};render()},
- exShow:()=>{S.ex.show=true;render()},
- exMark:b=>{const e=S.ex,n=e.list[e.i],ok=b.dataset.ok==="1";e.res[n]=ok;rate(n,ok?2:0);e.i++;e.show=false;if(e.i>=e.list.length)e.end=Date.now();render()},
- exAgain:()=>{S.ex=null;render()}};
-document.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b)return;const f=A[b.dataset.a];if(f){if(["mode","rng"].includes(b.dataset.a)){S.okC=0;S.tot=0}f(b,e)}});
-document.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.classList&&e.target.classList.contains("bl")){e.preventDefault();A.fillCheck()}});
+ play:b=>say([+b.dataset.n]),playAll:()=>say(R()),drill:()=>drill(R()),
+ stop:()=>{S.speaking=false;clearTimeout(drillT);if(hasTTS)speechSynthesis.cancel();mark(0)},
+ nmCheck:()=>{const v=+$("#nmIn").value;if(!v)return;S.nm.ans=v;S.tot++;if(v===S.nm.n)S.okC++;render()},
+ nmNext:()=>{newNm();render()}};
+document.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b)return;const f=A[b.dataset.a];if(f)f(b,e)});
+document.addEventListener("keydown",e=>{if(e.target&&e.target.classList&&e.target.classList.contains("bl")&&e.target.dataset.ans&&e.key==="Enter"){e.preventDefault();A.fillCheck();return}const tg=e.target&&e.target.tagName;if(S.le&&S.le.end===null&&$("#leBox")&&e.target!==$("#leIn")&&!["INPUT","TEXTAREA","SELECT"].includes(tg)&&e.key.length===1&&!e.metaKey&&!e.ctrlKey){e.preventDefault();leKey(e.key)}});
 const oP=$("#oP"),oT=$("#oT");oP.checked=!!st.opt.punct;oT.checked=!!st.opt.tone;
 oP.onchange=()=>{st.opt.punct=oP.checked;save()};oT.onchange=()=>{st.opt.tone=oT.checked;save()};
-if(!MODES.some(m=>m[0]===st.mode))st.mode="review";
 drawTop();render();
 }
 </script>
